@@ -1,0 +1,10 @@
+[
+  {"question":"Em quantos dias o fornecedor precisa entregar os materiais?","relevant_document_id":"POL-001"},
+  {"question":"Como comunicar atrasos na entrega?","relevant_document_id":"POL-001"},
+  {"question":"Quando ocorre o pagamento após a aprovação da nota fiscal?","relevant_document_id":"POL-002"},
+  {"question":"O que acontece se a nota fiscal estiver incorreta?","relevant_document_id":"POL-002"},
+  {"question":"Qual é a periodicidade da contagem cíclica de itens de alto giro?","relevant_document_id":"POL-003"},
+  {"question":"Como movimentar produtos com validade?","relevant_document_id":"POL-003"},
+  {"question":"É obrigatório usar autenticação multifator?","relevant_document_id":"POL-004"},
+  {"question":"É permitido compartilhar credenciais corporativas?","relevant_document_id":"POL-004"}
+]
