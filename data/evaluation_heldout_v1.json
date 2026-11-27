@@ -1,0 +1,14 @@
+[
+  {"id":"H01","question":"Depois que um pedido de materiais rotineiro é confirmado, qual o limite em dias para a entrega?","as_of":2026,"answerable":true,"evidence_document_ids":["ENT-2026"],"required_facts":["30 dias corridos"],"category":"parafrase"},
+  {"id":"H02","question":"Para um fornecimento emergencial liberado, em quantas horas ele precisa chegar?","as_of":2026,"answerable":true,"evidence_document_ids":["URG-2026"],"required_facts":["48 horas"],"category":"parafrase"},
+  {"id":"H03","question":"Qual é o prazo para solicitar devolução de itens que não passaram na inspeção?","as_of":2026,"answerable":true,"evidence_document_ids":["DEV-2026"],"required_facts":["10 dias uteis"],"category":"parafrase"},
+  {"id":"H04","question":"No procedimento de 2024, qual era o prazo de quitação de notas fiscais já aprovadas?","as_of":2024,"answerable":true,"evidence_document_ids":["PAG-2024"],"required_facts":["20 dias uteis"],"category":"historica"},
+  {"id":"H05","question":"Com que frequência são contados os produtos de maior movimentação?","as_of":2026,"answerable":true,"evidence_document_ids":["EST-2026"],"required_facts":["mensalmente"],"category":"parafrase"},
+  {"id":"H06","question":"Qual é a regra de prioridade de saída para produtos perecíveis com data de validade?","as_of":2026,"answerable":true,"evidence_document_ids":["VAL-2026"],"required_facts":["primeiro a vencer"],"category":"parafrase"},
+  {"id":"H07","question":"Compare o prazo de entrega regular de materiais com o prazo de chegada de um pedido emergencial.","as_of":2026,"answerable":true,"evidence_document_ids":["ENT-2026","URG-2026"],"required_facts":["30 dias corridos","48 horas"],"category":"multiplas_evidencias"},
+  {"id":"H08","question":"Após aprovação, quanto tempo leva o pagamento de uma nota fiscal e quanto leva um adiantamento contratual autorizado?","as_of":2026,"answerable":true,"evidence_document_ids":["PAG-2026","ANT-2026"],"required_facts":["15 dias uteis","5 dias uteis"],"category":"multiplas_evidencias"},
+  {"id":"H09","question":"Qual é o valor exato em reais da multa de atraso para todo fornecedor?","as_of":2026,"answerable":false,"evidence_document_ids":[],"required_facts":[],"category":"sem_resposta"},
+  {"id":"H10","question":"Quantas pessoas obrigatoriamente compõem a equipe de segurança da informação?","as_of":2026,"answerable":false,"evidence_document_ids":[],"required_facts":[],"category":"sem_resposta"},
+  {"id":"H11","question":"Qual é o teto em reais por noite para hospedagem em viagem de trabalho?","as_of":2026,"answerable":false,"evidence_document_ids":[],"required_facts":[],"category":"sem_resposta"},
+  {"id":"H12","question":"Qual é o nome do software usado pela tesouraria para conciliação bancária?","as_of":2026,"answerable":false,"evidence_document_ids":[],"required_facts":[],"category":"sem_resposta"}
+]

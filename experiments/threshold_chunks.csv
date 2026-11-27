@@ -1,0 +1,442 @@
+﻿strategy,document_id,chunk_id,chars,tokens,text
+recursive_50,MANUAL-logistica-2024-1,3d7bef11e40b6fe241fca393,211,50,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido. A comunicação de atraso é feita ao comprador. Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+recursive_50,MANUAL-logistica-2024-1,17d7d479f070e644134f94e4,179,40,tinham prazo de 72 horas após a liberação. O prazo de pedidos comuns seguia política própria. Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+recursive_50,MANUAL-financeiro-2024-2,115453833be9ff1101959b29,199,45,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação. A regra foi substituída em 2026. Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização.
+recursive_50,MANUAL-financeiro-2024-2,9e98a9fa95a1ba158d5ca97b,122,30,em até 10 dias úteis após autorização. Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+recursive_50,MANUAL-logistica-2026-1,2dfd8db1141cf65e6fdb5b77,174,40,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido. A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+recursive_50,MANUAL-logistica-2026-1,066d2ff3a2611c0122589376,189,42,de chegada e comunica atrasos ao comprador. Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação. O prazo normal de entrega não se aplica a essa modalidade.
+recursive_50,MANUAL-logistica-2026-1,aebf992099be2d1b17e01db9,189,42,de entrega não se aplica a essa modalidade. O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional. A confirmação do pedido não inicia essa contagem.
+recursive_50,MANUAL-logistica-2026-1,071f1fc7be0e286d003acaa4,206,46,confirmação do pedido não inicia essa contagem. O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção. A transportadora não define o prazo de entrega do pedido original.
+recursive_50,MANUAL-logistica-2026-1,e250a98e6e07a5bda0989c4b,198,41,"define o prazo de entrega do pedido original. Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão. A multa contratual depende do contrato específico."
+recursive_50,MANUAL-logistica-2026-1,290117172a39b27a76a2b070,234,47,multa contratual depende do contrato específico. Alterações de rota devem ser registradas antes da chegada do veículo. O registro de rota não modifica o prazo contratual de entrega. A placa e a transportadora devem constar no sistema.
+recursive_50,MANUAL-logistica-2026-1,e3e80a648b7117ac355b33b4,257,62,e a transportadora devem constar no sistema. Materiais frágeis exigem embalagem reforçada e etiqueta visível. A inspeção verifica avarias antes de confirmar o recebimento. O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada.
+recursive_50,MANUAL-logistica-2026-1,0f73f0a2693a9ce2e2053fb6,232,47,física em até 2 dias úteis após a chegada. Esse prazo de recebimento não inclui o transporte do fornecedor. A entrega padrão é controlada por política distinta. Divergências de quantidade são registradas em formulário de ocorrência.
+recursive_50,MANUAL-financeiro-2026-2,781937bb70a9566564fd114e,242,55,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação. Uma nota corrigida reinicia a contagem a partir da nova aprovação. Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+recursive_50,MANUAL-financeiro-2026-2,6323c368e412fface89d8840,247,62,até 5 dias úteis após a autorização de alçada. Não se confundem com o pagamento regular de notas fiscais. Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes. Reembolso não é pagamento de fornecedor.
+recursive_50,MANUAL-financeiro-2026-2,ee202c8deffc05d8fb511635,254,60,Reembolso não é pagamento de fornecedor. Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção. É proibido pagar uma nota rejeitada antes de nova aprovação. A conciliação bancária compara diariamente os lançamentos e os extratos.
+recursive_50,MANUAL-financeiro-2026-2,f316885b86001c1ca908941c,242,49,diariamente os lançamentos e os extratos. Divergências devem ser investigadas antes do fechamento contábil. Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização.
+recursive_50,MANUAL-financeiro-2026-2,86d79eeb088e60ea0ac2cd03,209,43,é definido individualmente na autorização. A previsão de pagamento de fornecedores é atualizada toda segunda-feira. O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+recursive_50,MANUAL-financeiro-2026-2,5a20012d9b076a4d0b0b0832,103,24,de nota fiscal nem garante a data de quitação. A tesouraria publica projeções para os próximos 30 dias.
+recursive_50,MANUAL-estoque-2026-3,d86abd724a89b1a3d47d16b8,224,53,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente. Toda divergência deve ser registrada. O inventário geral ocorre uma vez por ano. A contagem cíclica não substitui o inventário geral.
+recursive_50,MANUAL-estoque-2026-3,9d8d063efed92b75a16a00a7,179,41,"cíclica não substitui o inventário geral. Produtos com validade seguem a regra primeiro a vencer, primeiro a sair. A data de entrada não tem prioridade sobre a data de vencimento."
+recursive_50,MANUAL-estoque-2026-3,6e0379a8d16273da3efbb1cd,239,51,não tem prioridade sobre a data de vencimento. Materiais danificados são segregados em área de quarentena até avaliação técnica. A liberação exige registro do responsável. Toda movimentação de estoque deve registrar o lote e o responsável.
+recursive_50,MANUAL-estoque-2026-3,74b99fa1686507b48d835005,102,21,estoque deve registrar o lote e o responsável. A etiqueta externa não substitui o registro no sistema.
+recursive_50,MANUAL-seguranca-2026-4,38d0a02cbae994b5be6434ad,253,53,"A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos. A senha isolada não é suficiente. É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento. Contas de serviço seguem política própria."
+recursive_50,MANUAL-seguranca-2026-4,6706984053b85d70943baa63,191,43,Contas de serviço seguem política própria. Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação. O usuário não deve apagar evidências.
+recursive_50,MANUAL-seguranca-2026-4,5a62f48f403b4ed8ca31498f,246,57,O usuário não deve apagar evidências. Contas sem utilização por 90 dias devem ser revisadas para possível desativação. A revisão não equivale à exclusão imediata. Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis.
+recursive_50,MANUAL-seguranca-2026-4,ad190267a07cdca5553cb73c,183,37,receber confirmação em até quatro horas úteis. Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum. A equipe de segurança trata incidentes em canal próprio.
+recursive_50,MANUAL-suprimentos-2026-5,379c1cc9fcd26fe9604ec202,213,51,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada. O menor preço não é o único critério. O fornecedor só pode receber novos pedidos após homologação cadastral."
+recursive_50,MANUAL-suprimentos-2026-5,a348582af37fd5b96e249497,238,52,novos pedidos após homologação cadastral. A equipe verifica documentação fiscal e integridade. A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada. O caráter emergencial não elimina a homologação.
+recursive_50,MANUAL-governanca-2026-6,5d5083632fcf879b91a9e2e2,234,47,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo. A retenção de outros registros segue tabela própria. A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+recursive_50,MANUAL-governanca-2026-6,1763142437bddc16db443b32,192,39,a versão anterior na data de entrada em vigor. Versões antigas permanecem disponíveis para auditoria. Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados.
+recursive_50,MANUAL-governanca-2026-6,2d07fb8619686c3423a50df1,238,48,com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos. Relatórios de auditoria interna são mantidos por sete anos após a emissão. Registros de compras seguem prazo próprio.
+recursive_50,MANUAL-governanca-2026-6,1a86e95ddca57348f8b9b4ef,112,22,Registros de compras seguem prazo próprio. O acesso a relatórios de auditoria depende de autorização específica.
+recursive_0,MANUAL-logistica-2024-1,0f137564c1603ca73dafb8cc,211,50,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido. A comunicação de atraso é feita ao comprador. Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+recursive_0,MANUAL-logistica-2024-1,8f9ec6aa261f28e56a31db5a,136,30,O prazo de pedidos comuns seguia política própria. Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+recursive_0,MANUAL-financeiro-2024-2,8103cf0a7b30e1f00d9b473a,199,45,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação. A regra foi substituída em 2026. Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização.
+recursive_0,MANUAL-financeiro-2024-2,a250228053bc4c3015b2cd4e,83,22,Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+recursive_0,MANUAL-logistica-2026-1,11078bb440c3cea0fe5b5d7c,174,40,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido. A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+recursive_0,MANUAL-logistica-2026-1,b303fa3eeeedd029c5aab043,241,53,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação. O prazo normal de entrega não se aplica a essa modalidade. O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+recursive_0,MANUAL-logistica-2026-1,258e1f2553f63acb91758766,208,47,A confirmação do pedido não inicia essa contagem. O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção. A transportadora não define o prazo de entrega do pedido original.
+recursive_0,MANUAL-logistica-2026-1,9e85e2dfec52682aca008aa4,222,46,"Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão. A multa contratual depende do contrato específico. Alterações de rota devem ser registradas antes da chegada do veículo."
+recursive_0,MANUAL-logistica-2026-1,847d008875a2c8ed02503b17,242,54,O registro de rota não modifica o prazo contratual de entrega. A placa e a transportadora devem constar no sistema. Materiais frágeis exigem embalagem reforçada e etiqueta visível. A inspeção verifica avarias antes de confirmar o recebimento.
+recursive_0,MANUAL-logistica-2026-1,01e1dd7e48a2d6ec5a4f4fd4,203,46,O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada. Esse prazo de recebimento não inclui o transporte do fornecedor. A entrega padrão é controlada por política distinta.
+recursive_0,MANUAL-logistica-2026-1,892b2d89590855e86fcce8e4,71,14,Divergências de quantidade são registradas em formulário de ocorrência.
+recursive_0,MANUAL-financeiro-2026-2,2475dc29b8178b3514686aa5,242,55,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação. Uma nota corrigida reinicia a contagem a partir da nova aprovação. Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+recursive_0,MANUAL-financeiro-2026-2,5d9b838b249925c7c8d80652,200,50,Não se confundem com o pagamento regular de notas fiscais. Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes. Reembolso não é pagamento de fornecedor.
+recursive_0,MANUAL-financeiro-2026-2,aeed0dd623c64334b0b7f88d,213,49,Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção. É proibido pagar uma nota rejeitada antes de nova aprovação. A conciliação bancária compara diariamente os lançamentos e os extratos.
+recursive_0,MANUAL-financeiro-2026-2,f4f2f7a9aeda63bde52ac454,200,40,Divergências devem ser investigadas antes do fechamento contábil. Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização.
+recursive_0,MANUAL-financeiro-2026-2,7ba7047735f22ccf25aeeab8,223,49,A previsão de pagamento de fornecedores é atualizada toda segunda-feira. O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação. A tesouraria publica projeções para os próximos 30 dias.
+recursive_0,MANUAL-estoque-2026-3,80a039d26434c3fb49ea4dfa,224,53,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente. Toda divergência deve ser registrada. O inventário geral ocorre uma vez por ano. A contagem cíclica não substitui o inventário geral.
+recursive_0,MANUAL-estoque-2026-3,9ade595b7179f3da06bf552c,219,49,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair. A data de entrada não tem prioridade sobre a data de vencimento. Materiais danificados são segregados em área de quarentena até avaliação técnica."
+recursive_0,MANUAL-estoque-2026-3,985871426e932af0d128b069,166,33,A liberação exige registro do responsável. Toda movimentação de estoque deve registrar o lote e o responsável. A etiqueta externa não substitui o registro no sistema.
+recursive_0,MANUAL-seguranca-2026-4,f8deae3a6c29fc04b9b42ee6,253,53,"A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos. A senha isolada não é suficiente. É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento. Contas de serviço seguem política própria."
+recursive_0,MANUAL-seguranca-2026-4,1c4f74ba33a03102a910fb70,229,52,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação. O usuário não deve apagar evidências. Contas sem utilização por 90 dias devem ser revisadas para possível desativação.
+recursive_0,MANUAL-seguranca-2026-4,b60f313341cf49f210e9c0a3,207,45,A revisão não equivale à exclusão imediata. Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis. Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+recursive_0,MANUAL-seguranca-2026-4,dfa104e19e078d22c8049784,56,11,A equipe de segurança trata incidentes em canal próprio.
+recursive_0,MANUAL-suprimentos-2026-5,4974d38b612e56d1ac17aae9,213,51,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada. O menor preço não é o único critério. O fornecedor só pode receber novos pedidos após homologação cadastral."
+recursive_0,MANUAL-suprimentos-2026-5,723d354bad9b9db529ee2c27,196,41,A equipe verifica documentação fiscal e integridade. A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada. O caráter emergencial não elimina a homologação.
+recursive_0,MANUAL-governanca-2026-6,4eec5108c85a38c999883b02,234,47,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo. A retenção de outros registros segue tabela própria. A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+recursive_0,MANUAL-governanca-2026-6,d9943da4a077223c5fd54a16,228,42,Versões antigas permanecem disponíveis para auditoria. Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+recursive_0,MANUAL-governanca-2026-6,e1829845143428c18ede5b73,187,41,Relatórios de auditoria interna são mantidos por sete anos após a emissão. Registros de compras seguem prazo próprio. O acesso a relatórios de auditoria depende de autorização específica.
+semantic_015,MANUAL-logistica-2024-1,326957b9e62a5f9826c4da02,211,50,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido. A comunicação de atraso é feita ao comprador. Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+semantic_015,MANUAL-logistica-2024-1,3752b734a115e4d09c14aeec,136,30,O prazo de pedidos comuns seguia política própria. Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+semantic_015,MANUAL-financeiro-2024-2,15c335b5c8bd179cc711b6f1,199,45,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação. A regra foi substituída em 2026. Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização.
+semantic_015,MANUAL-financeiro-2024-2,edc85d2388f87fb1baa82bf1,83,22,Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+semantic_015,MANUAL-logistica-2026-1,8cc761664e0dd86c37579d9e,174,40,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido. A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+semantic_015,MANUAL-logistica-2026-1,58b6404506ea2dd8fe935bd4,241,53,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação. O prazo normal de entrega não se aplica a essa modalidade. O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+semantic_015,MANUAL-logistica-2026-1,7f1b7aa863e70516cec0b2e6,208,47,A confirmação do pedido não inicia essa contagem. O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção. A transportadora não define o prazo de entrega do pedido original.
+semantic_015,MANUAL-logistica-2026-1,29d26408d07850bad530c9cb,222,46,"Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão. A multa contratual depende do contrato específico. Alterações de rota devem ser registradas antes da chegada do veículo."
+semantic_015,MANUAL-logistica-2026-1,057edba7afcc216709190b72,62,13,O registro de rota não modifica o prazo contratual de entrega.
+semantic_015,MANUAL-logistica-2026-1,5c44df3a50e58eba295d29e5,117,27,A placa e a transportadora devem constar no sistema. Materiais frágeis exigem embalagem reforçada e etiqueta visível.
+semantic_015,MANUAL-logistica-2026-1,191fe009403089d699a0d33d,212,50,A inspeção verifica avarias antes de confirmar o recebimento. O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada. Esse prazo de recebimento não inclui o transporte do fornecedor.
+semantic_015,MANUAL-logistica-2026-1,370373406a4163aefbfc51b9,124,24,A entrega padrão é controlada por política distinta. Divergências de quantidade são registradas em formulário de ocorrência.
+semantic_015,MANUAL-financeiro-2026-2,93f0321283f9cab8466b7946,242,55,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação. Uma nota corrigida reinicia a contagem a partir da nova aprovação. Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+semantic_015,MANUAL-financeiro-2026-2,f719a630210d1d9424cabaf1,200,50,Não se confundem com o pagamento regular de notas fiscais. Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes. Reembolso não é pagamento de fornecedor.
+semantic_015,MANUAL-financeiro-2026-2,74f0d3de0451b17fc8112742,140,34,Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção. É proibido pagar uma nota rejeitada antes de nova aprovação.
+semantic_015,MANUAL-financeiro-2026-2,70c771b55544b3a32c7aa978,138,31,A conciliação bancária compara diariamente os lançamentos e os extratos. Divergências devem ser investigadas antes do fechamento contábil.
+semantic_015,MANUAL-financeiro-2026-2,f108a72427eefc8000d68f98,207,40,Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização. A previsão de pagamento de fornecedores é atualizada toda segunda-feira.
+semantic_015,MANUAL-financeiro-2026-2,325950e0f35ae95e5852124c,93,20,O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+semantic_015,MANUAL-financeiro-2026-2,2edd326f81a769059db6309a,56,13,A tesouraria publica projeções para os próximos 30 dias.
+semantic_015,MANUAL-estoque-2026-3,d19292bc4ef784e4923e8c9b,224,53,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente. Toda divergência deve ser registrada. O inventário geral ocorre uma vez por ano. A contagem cíclica não substitui o inventário geral.
+semantic_015,MANUAL-estoque-2026-3,2e69cd5360f97489dbcd9df5,137,31,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair. A data de entrada não tem prioridade sobre a data de vencimento."
+semantic_015,MANUAL-estoque-2026-3,c67b893b02cd31723bc7051f,192,41,Materiais danificados são segregados em área de quarentena até avaliação técnica. A liberação exige registro do responsável. Toda movimentação de estoque deve registrar o lote e o responsável.
+semantic_015,MANUAL-estoque-2026-3,54505cecb72c22eb5bb2423f,55,10,A etiqueta externa não substitui o registro no sistema.
+semantic_015,MANUAL-seguranca-2026-4,44b5e684c6ce6b45365eb4af,210,44,"A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos. A senha isolada não é suficiente. É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento."
+semantic_015,MANUAL-seguranca-2026-4,583ff47c73239cb8831e317d,42,9,Contas de serviço seguem política própria.
+semantic_015,MANUAL-seguranca-2026-4,53d9a4dfff2f70cdcb5c1f4b,110,23,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação.
+semantic_015,MANUAL-seguranca-2026-4,cf7af85da40460177b6606ad,162,40,O usuário não deve apagar evidências. Contas sem utilização por 90 dias devem ser revisadas para possível desativação. A revisão não equivale à exclusão imediata.
+semantic_015,MANUAL-seguranca-2026-4,fc4b957bb2e59cd3e11c2d7b,163,34,Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis. Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+semantic_015,MANUAL-seguranca-2026-4,4824a504b6e8ddcf79ba79e3,56,11,A equipe de segurança trata incidentes em canal próprio.
+semantic_015,MANUAL-suprimentos-2026-5,8485a2d038b2abc60916defd,142,34,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada. O menor preço não é o único critério."
+semantic_015,MANUAL-suprimentos-2026-5,ec07c9adcbe09aacdc7e93b0,70,17,O fornecedor só pode receber novos pedidos após homologação cadastral.
+semantic_015,MANUAL-suprimentos-2026-5,e875df7925f1528ba9e1a3de,196,41,A equipe verifica documentação fiscal e integridade. A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada. O caráter emergencial não elimina a homologação.
+semantic_015,MANUAL-governanca-2026-6,d93fbb329f6dd77f1556c844,234,47,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo. A retenção de outros registros segue tabela própria. A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+semantic_015,MANUAL-governanca-2026-6,303b3dddb614b362c4dec30a,54,11,Versões antigas permanecem disponíveis para auditoria.
+semantic_015,MANUAL-governanca-2026-6,3b3b921c1a76263666a622f3,173,31,Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+semantic_015,MANUAL-governanca-2026-6,81fb47a9891cc2ad0f375f26,187,41,Relatórios de auditoria interna são mantidos por sete anos após a emissão. Registros de compras seguem prazo próprio. O acesso a relatórios de auditoria depende de autorização específica.
+semantic_025,MANUAL-logistica-2024-1,467de0bdd65c04b62b74385a,211,50,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido. A comunicação de atraso é feita ao comprador. Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+semantic_025,MANUAL-logistica-2024-1,3d50a57cffe18b633f07e1ab,50,12,O prazo de pedidos comuns seguia política própria.
+semantic_025,MANUAL-logistica-2024-1,fc82b23256a4bf296e5e46ea,85,18,Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+semantic_025,MANUAL-financeiro-2024-2,6fe43213a065d57ff6c80edc,199,45,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação. A regra foi substituída em 2026. Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização.
+semantic_025,MANUAL-financeiro-2024-2,a734bc2056b077a88f349815,83,22,Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+semantic_025,MANUAL-logistica-2026-1,26a9f758834dea785811e873,174,40,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido. A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+semantic_025,MANUAL-logistica-2026-1,043c392744a7c4bff99e2c2e,241,53,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação. O prazo normal de entrega não se aplica a essa modalidade. O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+semantic_025,MANUAL-logistica-2026-1,01baa21383560e75fe78a95b,49,11,A confirmação do pedido não inicia essa contagem.
+semantic_025,MANUAL-logistica-2026-1,2dbc4d6d58d5ac0b878ca9b7,91,23,O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção.
+semantic_025,MANUAL-logistica-2026-1,84c8a658553d7b869ffb8bb7,219,45,"A transportadora não define o prazo de entrega do pedido original. Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão. A multa contratual depende do contrato específico."
+semantic_025,MANUAL-logistica-2026-1,43aff5a31789b3e55fce5995,132,27,Alterações de rota devem ser registradas antes da chegada do veículo. O registro de rota não modifica o prazo contratual de entrega.
+semantic_025,MANUAL-logistica-2026-1,30ed39039d9cf1b0a0953e64,117,27,A placa e a transportadora devem constar no sistema. Materiais frágeis exigem embalagem reforçada e etiqueta visível.
+semantic_025,MANUAL-logistica-2026-1,0f0ada522e8ae20534dd66c6,147,37,A inspeção verifica avarias antes de confirmar o recebimento. O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada.
+semantic_025,MANUAL-logistica-2026-1,9ba0253420895b5fce7ce62e,189,37,Esse prazo de recebimento não inclui o transporte do fornecedor. A entrega padrão é controlada por política distinta. Divergências de quantidade são registradas em formulário de ocorrência.
+semantic_025,MANUAL-financeiro-2026-2,cfc7cf2d5823590eaec7acc6,242,55,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação. Uma nota corrigida reinicia a contagem a partir da nova aprovação. Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+semantic_025,MANUAL-financeiro-2026-2,7cc0f6ec0103e5afd01f013e,58,13,Não se confundem com o pagamento regular de notas fiscais.
+semantic_025,MANUAL-financeiro-2026-2,7ca765612de95341a3df6aa2,100,26,Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes.
+semantic_025,MANUAL-financeiro-2026-2,1dd60256b13f76a587787903,181,45,Reembolso não é pagamento de fornecedor. Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção. É proibido pagar uma nota rejeitada antes de nova aprovação.
+semantic_025,MANUAL-financeiro-2026-2,50de21be4ef0b3b3d97ddee6,72,15,A conciliação bancária compara diariamente os lançamentos e os extratos.
+semantic_025,MANUAL-financeiro-2026-2,385b24434b0bdbf9c731e4dc,65,16,Divergências devem ser investigadas antes do fechamento contábil.
+semantic_025,MANUAL-financeiro-2026-2,4b415ff0cd3e2f313f0a9769,207,40,Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização. A previsão de pagamento de fornecedores é atualizada toda segunda-feira.
+semantic_025,MANUAL-financeiro-2026-2,0f8f12208dac2678404fd8c4,93,20,O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+semantic_025,MANUAL-financeiro-2026-2,43179bdabf12f7402df9b018,56,13,A tesouraria publica projeções para os próximos 30 dias.
+semantic_025,MANUAL-estoque-2026-3,8d27a50036c2fceefec8aff4,90,21,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente.
+semantic_025,MANUAL-estoque-2026-3,2d6e7be765af67100f672c69,37,9,Toda divergência deve ser registrada.
+semantic_025,MANUAL-estoque-2026-3,3569038c75acbac33996f96f,95,23,O inventário geral ocorre uma vez por ano. A contagem cíclica não substitui o inventário geral.
+semantic_025,MANUAL-estoque-2026-3,738c7d6285d198ea8c284fd3,72,17,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair."
+semantic_025,MANUAL-estoque-2026-3,47104c0fa5d246d91d808e13,64,14,A data de entrada não tem prioridade sobre a data de vencimento.
+semantic_025,MANUAL-estoque-2026-3,c0cbf20e00f243414c39bb77,81,18,Materiais danificados são segregados em área de quarentena até avaliação técnica.
+semantic_025,MANUAL-estoque-2026-3,80467b5cf0dca6463b31e6c8,110,23,A liberação exige registro do responsável. Toda movimentação de estoque deve registrar o lote e o responsável.
+semantic_025,MANUAL-estoque-2026-3,47cf3a3cfc6bf074839c1ccf,55,10,A etiqueta externa não substitui o registro no sistema.
+semantic_025,MANUAL-seguranca-2026-4,a90834220ddcc07fe713b802,85,18,A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos.
+semantic_025,MANUAL-seguranca-2026-4,3328d625c74893300d0933c1,33,9,A senha isolada não é suficiente.
+semantic_025,MANUAL-seguranca-2026-4,e0d5a5b9cc22380ba846c5de,90,17,"É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento."
+semantic_025,MANUAL-seguranca-2026-4,4aefe0f58f3305ac30de222f,42,9,Contas de serviço seguem política própria.
+semantic_025,MANUAL-seguranca-2026-4,34127178b70e468852c686ac,110,23,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação.
+semantic_025,MANUAL-seguranca-2026-4,68b071c0699fbe092d1c3106,37,11,O usuário não deve apagar evidências.
+semantic_025,MANUAL-seguranca-2026-4,1dcec355d55cbf106d7eb18c,124,29,Contas sem utilização por 90 dias devem ser revisadas para possível desativação. A revisão não equivale à exclusão imediata.
+semantic_025,MANUAL-seguranca-2026-4,c5a794a0b5acc9b828340f0d,83,17,Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis.
+semantic_025,MANUAL-seguranca-2026-4,90631ef18da2fbbd958da600,79,17,Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+semantic_025,MANUAL-seguranca-2026-4,d726a8d5a614e1c37b46ac60,56,11,A equipe de segurança trata incidentes em canal próprio.
+semantic_025,MANUAL-suprimentos-2026-5,453061644b1f2c628d09bbbb,142,34,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada. O menor preço não é o único critério."
+semantic_025,MANUAL-suprimentos-2026-5,d3689d6296d5ed3c67572d66,70,17,O fornecedor só pode receber novos pedidos após homologação cadastral.
+semantic_025,MANUAL-suprimentos-2026-5,6f169ff2bdd61873b6515419,196,41,A equipe verifica documentação fiscal e integridade. A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada. O caráter emergencial não elimina a homologação.
+semantic_025,MANUAL-governanca-2026-6,9aa30b7df421a710dd01e0d5,147,31,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo. A retenção de outros registros segue tabela própria.
+semantic_025,MANUAL-governanca-2026-6,2f644e4e9fd4b828925e06c6,141,27,A publicação de nova política substitui a versão anterior na data de entrada em vigor. Versões antigas permanecem disponíveis para auditoria.
+semantic_025,MANUAL-governanca-2026-6,ed83b46968086f06747d4282,173,31,Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+semantic_025,MANUAL-governanca-2026-6,fdb6e029148e504160d93943,187,41,Relatórios de auditoria interna são mantidos por sete anos após a emissão. Registros de compras seguem prazo próprio. O acesso a relatórios de auditoria depende de autorização específica.
+semantic_035,MANUAL-logistica-2024-1,2c3e32d53c95bf269765bb0c,101,24,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido.
+semantic_035,MANUAL-logistica-2024-1,ae82c4daf50a1a8019872312,45,11,A comunicação de atraso é feita ao comprador.
+semantic_035,MANUAL-logistica-2024-1,8f9660ea98d84f8be2b14267,63,15,Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+semantic_035,MANUAL-logistica-2024-1,e0e63aeac6286da6f007cc84,50,12,O prazo de pedidos comuns seguia política própria.
+semantic_035,MANUAL-logistica-2024-1,0f18a0c7f728c278a0d8e729,85,18,Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+semantic_035,MANUAL-financeiro-2024-2,80178bbb011918c2d1bf2cdc,85,19,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação.
+semantic_035,MANUAL-financeiro-2024-2,1f034ad849028dc82543c779,32,9,A regra foi substituída em 2026.
+semantic_035,MANUAL-financeiro-2024-2,6359e2305cec17c59e3f38c5,164,39,Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização. Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+semantic_035,MANUAL-logistica-2026-1,c28f33a0385c03acb41badf2,174,40,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido. A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+semantic_035,MANUAL-logistica-2026-1,3a5b71cea9d349f6b4fa12b5,86,19,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação.
+semantic_035,MANUAL-logistica-2026-1,184949485300f7b57e11ee0a,154,34,O prazo normal de entrega não se aplica a essa modalidade. O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+semantic_035,MANUAL-logistica-2026-1,08bbf332d428095f53cabb16,49,11,A confirmação do pedido não inicia essa contagem.
+semantic_035,MANUAL-logistica-2026-1,c3ad669cfd6b53e8a193b5a4,91,23,O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção.
+semantic_035,MANUAL-logistica-2026-1,3e9ec5397e51f110b2e0d134,219,45,"A transportadora não define o prazo de entrega do pedido original. Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão. A multa contratual depende do contrato específico."
+semantic_035,MANUAL-logistica-2026-1,a5348aafa53c0ef8c97de764,69,14,Alterações de rota devem ser registradas antes da chegada do veículo.
+semantic_035,MANUAL-logistica-2026-1,141eeb3f0e0e6b38cdf4ac80,62,13,O registro de rota não modifica o prazo contratual de entrega.
+semantic_035,MANUAL-logistica-2026-1,62a09368d1abcdcd22a4c82f,117,27,A placa e a transportadora devem constar no sistema. Materiais frágeis exigem embalagem reforçada e etiqueta visível.
+semantic_035,MANUAL-logistica-2026-1,53f6e4e61cc2a85a73ecd9ac,61,14,A inspeção verifica avarias antes de confirmar o recebimento.
+semantic_035,MANUAL-logistica-2026-1,05ebea29d18a656b64b44bf2,85,23,O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada.
+semantic_035,MANUAL-logistica-2026-1,3542914208c8c6243aab98dd,64,13,Esse prazo de recebimento não inclui o transporte do fornecedor.
+semantic_035,MANUAL-logistica-2026-1,fc56bc400d0120bb8987068d,52,10,A entrega padrão é controlada por política distinta.
+semantic_035,MANUAL-logistica-2026-1,f92ab5cc5f3acaad00a26898,71,14,Divergências de quantidade são registradas em formulário de ocorrência.
+semantic_035,MANUAL-financeiro-2026-2,d62c854561b533a808d41275,151,33,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação. Uma nota corrigida reinicia a contagem a partir da nova aprovação.
+semantic_035,MANUAL-financeiro-2026-2,f4845eb0ade7efb2279b8706,90,22,Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+semantic_035,MANUAL-financeiro-2026-2,6e7f24d3cf4f4fe7d4b5064f,58,13,Não se confundem com o pagamento regular de notas fiscais.
+semantic_035,MANUAL-financeiro-2026-2,1430c534258b81366467c7ef,100,26,Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes.
+semantic_035,MANUAL-financeiro-2026-2,9e6efb3a0827da471ed02c3a,120,29,Reembolso não é pagamento de fornecedor. Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção.
+semantic_035,MANUAL-financeiro-2026-2,4c1a5b86c7e023fa02d24b43,60,16,É proibido pagar uma nota rejeitada antes de nova aprovação.
+semantic_035,MANUAL-financeiro-2026-2,caf939a247f62d009bb7c0e6,72,15,A conciliação bancária compara diariamente os lançamentos e os extratos.
+semantic_035,MANUAL-financeiro-2026-2,63694cc38985df6bc70db03a,65,16,Divergências devem ser investigadas antes do fechamento contábil.
+semantic_035,MANUAL-financeiro-2026-2,650ddb826ccbe0c846fdca5e,134,24,Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização.
+semantic_035,MANUAL-financeiro-2026-2,76aff857dce698d6fe46f6a1,72,16,A previsão de pagamento de fornecedores é atualizada toda segunda-feira.
+semantic_035,MANUAL-financeiro-2026-2,e334bd627b822ecd647e2dea,93,20,O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+semantic_035,MANUAL-financeiro-2026-2,33af28a6952be8a7f88396c8,56,13,A tesouraria publica projeções para os próximos 30 dias.
+semantic_035,MANUAL-estoque-2026-3,3ad0a7561af93c20a226cf48,90,21,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente.
+semantic_035,MANUAL-estoque-2026-3,c486e7caa6370a9eba230b9b,37,9,Toda divergência deve ser registrada.
+semantic_035,MANUAL-estoque-2026-3,8b120abf9b57ea625d4edef4,95,23,O inventário geral ocorre uma vez por ano. A contagem cíclica não substitui o inventário geral.
+semantic_035,MANUAL-estoque-2026-3,46e5dd059ddef1182e87d09e,72,17,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair."
+semantic_035,MANUAL-estoque-2026-3,1b1f8194024257383026b868,64,14,A data de entrada não tem prioridade sobre a data de vencimento.
+semantic_035,MANUAL-estoque-2026-3,ae056efbe64d3b7b885562a7,81,18,Materiais danificados são segregados em área de quarentena até avaliação técnica.
+semantic_035,MANUAL-estoque-2026-3,1f4b0396ae376662f8ecc20e,110,23,A liberação exige registro do responsável. Toda movimentação de estoque deve registrar o lote e o responsável.
+semantic_035,MANUAL-estoque-2026-3,0c194ea55b704e843079994b,55,10,A etiqueta externa não substitui o registro no sistema.
+semantic_035,MANUAL-seguranca-2026-4,9b973d9ba99a215dfbe8b8a7,85,18,A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos.
+semantic_035,MANUAL-seguranca-2026-4,8040db5ae3611284f4077b10,33,9,A senha isolada não é suficiente.
+semantic_035,MANUAL-seguranca-2026-4,f97c0f4ef356efdfb5af5ccc,90,17,"É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento."
+semantic_035,MANUAL-seguranca-2026-4,a002f3e3f91d248274b2c9c2,42,9,Contas de serviço seguem política própria.
+semantic_035,MANUAL-seguranca-2026-4,a2a23f35b3ae4aeeba316677,110,23,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação.
+semantic_035,MANUAL-seguranca-2026-4,fccb7639f6028cb15183417c,37,11,O usuário não deve apagar evidências.
+semantic_035,MANUAL-seguranca-2026-4,b99437fd7db4f6efd898d147,80,18,Contas sem utilização por 90 dias devem ser revisadas para possível desativação.
+semantic_035,MANUAL-seguranca-2026-4,beb9a1d81fcaa777d61b3d79,43,11,A revisão não equivale à exclusão imediata.
+semantic_035,MANUAL-seguranca-2026-4,87db41184de81fa20608db79,83,17,Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis.
+semantic_035,MANUAL-seguranca-2026-4,4735523f71c72cb1fc1e02ee,79,17,Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+semantic_035,MANUAL-seguranca-2026-4,264f1d9b91ab86f28c0437e5,56,11,A equipe de segurança trata incidentes em canal próprio.
+semantic_035,MANUAL-suprimentos-2026-5,8471c87c74ab93154955e7dd,142,34,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada. O menor preço não é o único critério."
+semantic_035,MANUAL-suprimentos-2026-5,f04a57f1da44a57ac663632b,70,17,O fornecedor só pode receber novos pedidos após homologação cadastral.
+semantic_035,MANUAL-suprimentos-2026-5,15151017eb87889e9fe80eaf,52,10,A equipe verifica documentação fiscal e integridade.
+semantic_035,MANUAL-suprimentos-2026-5,7c8b504a02419d0f8255c25c,94,20,A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada.
+semantic_035,MANUAL-suprimentos-2026-5,74abd5fd24034cc631ac12bc,48,11,O caráter emergencial não elimina a homologação.
+semantic_035,MANUAL-governanca-2026-6,c14fa036abe65403ea516fc1,147,31,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo. A retenção de outros registros segue tabela própria.
+semantic_035,MANUAL-governanca-2026-6,745d7d1569d1d5cad35d2c45,86,16,A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+semantic_035,MANUAL-governanca-2026-6,54ea88e08e47966d2f08573e,54,11,Versões antigas permanecem disponíveis para auditoria.
+semantic_035,MANUAL-governanca-2026-6,d373f03407d9038f9858ae28,173,31,Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+semantic_035,MANUAL-governanca-2026-6,f287aae8080bd5d32bb09179,74,19,Relatórios de auditoria interna são mantidos por sete anos após a emissão.
+semantic_035,MANUAL-governanca-2026-6,f8be4f93a22e3e39efa6d7c1,42,9,Registros de compras seguem prazo próprio.
+semantic_035,MANUAL-governanca-2026-6,486160fadc7fb19260ee3134,69,13,O acesso a relatórios de auditoria depende de autorização específica.
+semantic_045,MANUAL-logistica-2024-1,1d74d5c391806d673253c76e,101,24,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido.
+semantic_045,MANUAL-logistica-2024-1,01f17beb337481a39ca6985a,45,11,A comunicação de atraso é feita ao comprador.
+semantic_045,MANUAL-logistica-2024-1,e5dc0bdba5eb2145096d9e02,63,15,Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+semantic_045,MANUAL-logistica-2024-1,15ca60fc67647532a7a56510,50,12,O prazo de pedidos comuns seguia política própria.
+semantic_045,MANUAL-logistica-2024-1,3336af50533549f09ecea152,85,18,Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+semantic_045,MANUAL-financeiro-2024-2,feaad5ccf91cb2ec7049cec0,85,19,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação.
+semantic_045,MANUAL-financeiro-2024-2,531945e0a1591aeb45edd91e,32,9,A regra foi substituída em 2026.
+semantic_045,MANUAL-financeiro-2024-2,9f7d935ba716e6f1cf7d33b4,164,39,Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização. Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+semantic_045,MANUAL-logistica-2026-1,0b1f3d3168f4a66fe94f85fa,101,24,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido.
+semantic_045,MANUAL-logistica-2026-1,d9a07137614635659b3ec2ee,72,16,A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+semantic_045,MANUAL-logistica-2026-1,13c0b74472f13f8adf5e7956,86,19,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação.
+semantic_045,MANUAL-logistica-2026-1,93cedce17f16714886d239e6,58,13,O prazo normal de entrega não se aplica a essa modalidade.
+semantic_045,MANUAL-logistica-2026-1,6bf55f7518bebebcd01f1ffe,95,21,O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+semantic_045,MANUAL-logistica-2026-1,e1030c0c9d399f4754d230a1,49,11,A confirmação do pedido não inicia essa contagem.
+semantic_045,MANUAL-logistica-2026-1,7661b0d6f5dc7df009ba4300,91,23,O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção.
+semantic_045,MANUAL-logistica-2026-1,46f47543994c35b3ad4b9cb3,66,13,A transportadora não define o prazo de entrega do pedido original.
+semantic_045,MANUAL-logistica-2026-1,1d57ce44d72e890795010e09,101,23,"Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão."
+semantic_045,MANUAL-logistica-2026-1,ead2ed2a6f50ffa620b73251,50,9,A multa contratual depende do contrato específico.
+semantic_045,MANUAL-logistica-2026-1,b129ad0872e344b863fba1fa,69,14,Alterações de rota devem ser registradas antes da chegada do veículo.
+semantic_045,MANUAL-logistica-2026-1,7036b8cd0be440654f7b0c70,62,13,O registro de rota não modifica o prazo contratual de entrega.
+semantic_045,MANUAL-logistica-2026-1,6551448d8683a53468a7642a,52,12,A placa e a transportadora devem constar no sistema.
+semantic_045,MANUAL-logistica-2026-1,a354ab3c5a7a523f4be56bb6,64,15,Materiais frágeis exigem embalagem reforçada e etiqueta visível.
+semantic_045,MANUAL-logistica-2026-1,9094f2a2a4426e0526504521,61,14,A inspeção verifica avarias antes de confirmar o recebimento.
+semantic_045,MANUAL-logistica-2026-1,41dfe482ad467afa93976736,85,23,O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada.
+semantic_045,MANUAL-logistica-2026-1,fc01d7ffe91db6741c97c0e9,64,13,Esse prazo de recebimento não inclui o transporte do fornecedor.
+semantic_045,MANUAL-logistica-2026-1,68513e4a845b491250e03453,52,10,A entrega padrão é controlada por política distinta.
+semantic_045,MANUAL-logistica-2026-1,164c4b202f4300174882c73d,71,14,Divergências de quantidade são registradas em formulário de ocorrência.
+semantic_045,MANUAL-financeiro-2026-2,a919b5646e3df5f4bffb9bbc,84,17,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação.
+semantic_045,MANUAL-financeiro-2026-2,1a94c3f2946e4da7690aff34,66,16,Uma nota corrigida reinicia a contagem a partir da nova aprovação.
+semantic_045,MANUAL-financeiro-2026-2,2384704633d523966f42061b,90,22,Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+semantic_045,MANUAL-financeiro-2026-2,953ed1199a0a5c765f7d73de,58,13,Não se confundem com o pagamento regular de notas fiscais.
+semantic_045,MANUAL-financeiro-2026-2,e00f268b0fbcba811e5d41dd,100,26,Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes.
+semantic_045,MANUAL-financeiro-2026-2,fcc227f3a6a17409ba9abb40,40,11,Reembolso não é pagamento de fornecedor.
+semantic_045,MANUAL-financeiro-2026-2,260d5cdf16367eac9ba3c8ee,79,18,Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção.
+semantic_045,MANUAL-financeiro-2026-2,738369fdfef9ba9aa3c3da50,60,16,É proibido pagar uma nota rejeitada antes de nova aprovação.
+semantic_045,MANUAL-financeiro-2026-2,b32832cb22b9bb3cb4016e94,72,15,A conciliação bancária compara diariamente os lançamentos e os extratos.
+semantic_045,MANUAL-financeiro-2026-2,3881c0ea6848b7d65de54774,65,16,Divergências devem ser investigadas antes do fechamento contábil.
+semantic_045,MANUAL-financeiro-2026-2,07cbeb0ff6adc58c579f2897,134,24,Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização.
+semantic_045,MANUAL-financeiro-2026-2,6a2cad9ca56cfcf1f316dfe9,72,16,A previsão de pagamento de fornecedores é atualizada toda segunda-feira.
+semantic_045,MANUAL-financeiro-2026-2,b3236a5b1e8056d838955c80,93,20,O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+semantic_045,MANUAL-financeiro-2026-2,e3bd33c6974679c78503c94e,56,13,A tesouraria publica projeções para os próximos 30 dias.
+semantic_045,MANUAL-estoque-2026-3,f0f6545131f733eb4bd43e8b,90,21,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente.
+semantic_045,MANUAL-estoque-2026-3,72107a8a22599bd4b084a851,37,9,Toda divergência deve ser registrada.
+semantic_045,MANUAL-estoque-2026-3,26b5b5f0a5ec33ea9f210f3b,42,10,O inventário geral ocorre uma vez por ano.
+semantic_045,MANUAL-estoque-2026-3,34da15cea280d7000bcf0b17,52,13,A contagem cíclica não substitui o inventário geral.
+semantic_045,MANUAL-estoque-2026-3,7f227be0c80bc67250ead3d5,72,17,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair."
+semantic_045,MANUAL-estoque-2026-3,8a24b331d96236b806cc2e55,64,14,A data de entrada não tem prioridade sobre a data de vencimento.
+semantic_045,MANUAL-estoque-2026-3,ce0875fe8bf1e6966c8bafc1,81,18,Materiais danificados são segregados em área de quarentena até avaliação técnica.
+semantic_045,MANUAL-estoque-2026-3,00f19c0af9360a5949fc963b,110,23,A liberação exige registro do responsável. Toda movimentação de estoque deve registrar o lote e o responsável.
+semantic_045,MANUAL-estoque-2026-3,f15e0c750b6fea99ac6a3fc8,55,10,A etiqueta externa não substitui o registro no sistema.
+semantic_045,MANUAL-seguranca-2026-4,b1c1776aeaa74322c4bf321d,85,18,A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos.
+semantic_045,MANUAL-seguranca-2026-4,76f2c6935d108516ff2f0f4b,33,9,A senha isolada não é suficiente.
+semantic_045,MANUAL-seguranca-2026-4,d87333bc6856157deff24b54,90,17,"É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento."
+semantic_045,MANUAL-seguranca-2026-4,85c5d3f4fc8afda40c1b319d,42,9,Contas de serviço seguem política própria.
+semantic_045,MANUAL-seguranca-2026-4,3adcb91166c6cb0773bf3251,110,23,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação.
+semantic_045,MANUAL-seguranca-2026-4,26301d65aa0cfa035b91465b,37,11,O usuário não deve apagar evidências.
+semantic_045,MANUAL-seguranca-2026-4,1b4c7922853f887d294c8eab,80,18,Contas sem utilização por 90 dias devem ser revisadas para possível desativação.
+semantic_045,MANUAL-seguranca-2026-4,b21fa4a1c86901bc59898f51,43,11,A revisão não equivale à exclusão imediata.
+semantic_045,MANUAL-seguranca-2026-4,1ca87ff2b862a64df2e7706c,83,17,Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis.
+semantic_045,MANUAL-seguranca-2026-4,eb8091de2529a25bf158c3b3,79,17,Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+semantic_045,MANUAL-seguranca-2026-4,e6c88b6574e45700b524ce8a,56,11,A equipe de segurança trata incidentes em canal próprio.
+semantic_045,MANUAL-suprimentos-2026-5,334ff4321aae52f4213330c9,104,24,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada."
+semantic_045,MANUAL-suprimentos-2026-5,6ab8eea2461eb9cc19a6f942,37,10,O menor preço não é o único critério.
+semantic_045,MANUAL-suprimentos-2026-5,3c55ff800c38e9e591b658a9,70,17,O fornecedor só pode receber novos pedidos após homologação cadastral.
+semantic_045,MANUAL-suprimentos-2026-5,673d611dd6c883fb11a0d239,52,10,A equipe verifica documentação fiscal e integridade.
+semantic_045,MANUAL-suprimentos-2026-5,887576579901d668d7255abb,94,20,A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada.
+semantic_045,MANUAL-suprimentos-2026-5,d8b796177fb01d06786cbbe2,48,11,O caráter emergencial não elimina a homologação.
+semantic_045,MANUAL-governanca-2026-6,09613789fd749d4bda1e5b3f,94,20,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo.
+semantic_045,MANUAL-governanca-2026-6,a2d296fe4fd0ccf232301f7d,52,11,A retenção de outros registros segue tabela própria.
+semantic_045,MANUAL-governanca-2026-6,82063c32d640228894e70578,86,16,A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+semantic_045,MANUAL-governanca-2026-6,11de0aa359eac64cdd3b7a86,54,11,Versões antigas permanecem disponíveis para auditoria.
+semantic_045,MANUAL-governanca-2026-6,d9c4ac221963b0d17efb988c,173,31,Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+semantic_045,MANUAL-governanca-2026-6,a404ef26c8ba2b429cce67ed,74,19,Relatórios de auditoria interna são mantidos por sete anos após a emissão.
+semantic_045,MANUAL-governanca-2026-6,bb42e1e5c05da5cdeb6160a7,42,9,Registros de compras seguem prazo próprio.
+semantic_045,MANUAL-governanca-2026-6,182e4b841ae49e5e2ff36de9,69,13,O acesso a relatórios de auditoria depende de autorização específica.
+semantic_055,MANUAL-logistica-2024-1,2719e532011be7f274a0d52e,101,24,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido.
+semantic_055,MANUAL-logistica-2024-1,bdaa95865120fa977c56e1bd,45,11,A comunicação de atraso é feita ao comprador.
+semantic_055,MANUAL-logistica-2024-1,f0d72917c00738eb317ffeeb,63,15,Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+semantic_055,MANUAL-logistica-2024-1,f6adbbc6cde3a8755b6e8f9b,50,12,O prazo de pedidos comuns seguia política própria.
+semantic_055,MANUAL-logistica-2024-1,e8ca4f1e06905feb2e90ebba,85,18,Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+semantic_055,MANUAL-financeiro-2024-2,45ce0c3c64e02275b8b40752,85,19,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação.
+semantic_055,MANUAL-financeiro-2024-2,b6c0c56bfa48cf051de30c77,32,9,A regra foi substituída em 2026.
+semantic_055,MANUAL-financeiro-2024-2,ac7c8327fe6487c9960147c7,164,39,Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização. Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+semantic_055,MANUAL-logistica-2026-1,d2de99003c36afc617757a5b,101,24,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido.
+semantic_055,MANUAL-logistica-2026-1,f028f8d5a5233adae4b2b1f2,72,16,A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+semantic_055,MANUAL-logistica-2026-1,aa02963c220ae70cd89444e7,86,19,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação.
+semantic_055,MANUAL-logistica-2026-1,c418328b173499df853a5bd9,58,13,O prazo normal de entrega não se aplica a essa modalidade.
+semantic_055,MANUAL-logistica-2026-1,27794fcf5aca87b36ae06d65,95,21,O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+semantic_055,MANUAL-logistica-2026-1,32efc154bab4b98973a22798,49,11,A confirmação do pedido não inicia essa contagem.
+semantic_055,MANUAL-logistica-2026-1,260a60d4fda82708f89188a1,91,23,O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção.
+semantic_055,MANUAL-logistica-2026-1,6741cd94ee5e7a92a3144ed3,66,13,A transportadora não define o prazo de entrega do pedido original.
+semantic_055,MANUAL-logistica-2026-1,a65ee402c5d48aff4d73feb9,101,23,"Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão."
+semantic_055,MANUAL-logistica-2026-1,5be47526f7b722ee598a6aa4,50,9,A multa contratual depende do contrato específico.
+semantic_055,MANUAL-logistica-2026-1,e3275db128692d2f83908c06,69,14,Alterações de rota devem ser registradas antes da chegada do veículo.
+semantic_055,MANUAL-logistica-2026-1,07f4ff0b9715453b9fcb04b6,62,13,O registro de rota não modifica o prazo contratual de entrega.
+semantic_055,MANUAL-logistica-2026-1,25a8feb27cc641d1fdb07bf7,52,12,A placa e a transportadora devem constar no sistema.
+semantic_055,MANUAL-logistica-2026-1,7e1c2ae4bd2ef4ec211adf96,64,15,Materiais frágeis exigem embalagem reforçada e etiqueta visível.
+semantic_055,MANUAL-logistica-2026-1,d65a8228fbdcfa3826bd8151,61,14,A inspeção verifica avarias antes de confirmar o recebimento.
+semantic_055,MANUAL-logistica-2026-1,c9d8b50698f4d697bedfd92d,85,23,O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada.
+semantic_055,MANUAL-logistica-2026-1,56601cd17975ff9fdc9fa307,64,13,Esse prazo de recebimento não inclui o transporte do fornecedor.
+semantic_055,MANUAL-logistica-2026-1,e2c7b45ccfc695e9579611bf,52,10,A entrega padrão é controlada por política distinta.
+semantic_055,MANUAL-logistica-2026-1,bfa5338fa74b4e64b4eaf6f0,71,14,Divergências de quantidade são registradas em formulário de ocorrência.
+semantic_055,MANUAL-financeiro-2026-2,e202ece6807fe817630f955e,84,17,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação.
+semantic_055,MANUAL-financeiro-2026-2,a70b2a395608827c276d148f,66,16,Uma nota corrigida reinicia a contagem a partir da nova aprovação.
+semantic_055,MANUAL-financeiro-2026-2,ca2aab139a3094526f8e7cdf,90,22,Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+semantic_055,MANUAL-financeiro-2026-2,8484f2a8d9d0a58cd47d6860,58,13,Não se confundem com o pagamento regular de notas fiscais.
+semantic_055,MANUAL-financeiro-2026-2,9a098fe13facd54553277bc3,100,26,Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes.
+semantic_055,MANUAL-financeiro-2026-2,bd87438d73d8f92df73c1fd9,40,11,Reembolso não é pagamento de fornecedor.
+semantic_055,MANUAL-financeiro-2026-2,adb3261bafd0cc16021b8ab4,79,18,Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção.
+semantic_055,MANUAL-financeiro-2026-2,67d1c6fa242cb9cb6ed3b439,60,16,É proibido pagar uma nota rejeitada antes de nova aprovação.
+semantic_055,MANUAL-financeiro-2026-2,cb30806beb19a3b017c3cf90,72,15,A conciliação bancária compara diariamente os lançamentos e os extratos.
+semantic_055,MANUAL-financeiro-2026-2,8a250eadde1b682f31f61ec2,65,16,Divergências devem ser investigadas antes do fechamento contábil.
+semantic_055,MANUAL-financeiro-2026-2,1e2184a35cf3a2398d5ac7ea,70,13,Pagamentos extraordinários exigem autorização da diretoria financeira.
+semantic_055,MANUAL-financeiro-2026-2,ab3a1d730c55b5b84fc7087b,63,11,O prazo de pagamento é definido individualmente na autorização.
+semantic_055,MANUAL-financeiro-2026-2,972d62b93a780872c2c45eee,72,16,A previsão de pagamento de fornecedores é atualizada toda segunda-feira.
+semantic_055,MANUAL-financeiro-2026-2,773b1e0a3506e623ede548ff,93,20,O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+semantic_055,MANUAL-financeiro-2026-2,898edf7fce12bbf79675e35b,56,13,A tesouraria publica projeções para os próximos 30 dias.
+semantic_055,MANUAL-estoque-2026-3,044321f6e975dbb6fa8e167a,90,21,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente.
+semantic_055,MANUAL-estoque-2026-3,2fdc35bef2391bb3d51f3ad4,37,9,Toda divergência deve ser registrada.
+semantic_055,MANUAL-estoque-2026-3,92f2278aafae3ff7da685bf7,42,10,O inventário geral ocorre uma vez por ano.
+semantic_055,MANUAL-estoque-2026-3,8a068487c7698115b7c8e298,52,13,A contagem cíclica não substitui o inventário geral.
+semantic_055,MANUAL-estoque-2026-3,7c2d62c8f442902d637ca93f,72,17,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair."
+semantic_055,MANUAL-estoque-2026-3,8fa1532bd6817982cb5ad834,64,14,A data de entrada não tem prioridade sobre a data de vencimento.
+semantic_055,MANUAL-estoque-2026-3,10a4b722de18ff627789206a,81,18,Materiais danificados são segregados em área de quarentena até avaliação técnica.
+semantic_055,MANUAL-estoque-2026-3,ad25af5f66492edf6e2cfad7,42,8,A liberação exige registro do responsável.
+semantic_055,MANUAL-estoque-2026-3,a64a8594516963520a694b93,67,15,Toda movimentação de estoque deve registrar o lote e o responsável.
+semantic_055,MANUAL-estoque-2026-3,55af75eda5989dc117751ee3,55,10,A etiqueta externa não substitui o registro no sistema.
+semantic_055,MANUAL-seguranca-2026-4,cc9e90770fb1701171c28974,85,18,A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos.
+semantic_055,MANUAL-seguranca-2026-4,81a7520261e4f76dd1dfba9d,33,9,A senha isolada não é suficiente.
+semantic_055,MANUAL-seguranca-2026-4,c1dc3856d4df68ae519fcbd9,90,17,"É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento."
+semantic_055,MANUAL-seguranca-2026-4,99a31a3108cb5149089cb6cf,42,9,Contas de serviço seguem política própria.
+semantic_055,MANUAL-seguranca-2026-4,1b90a29c8fbb4648019e97ba,110,23,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação.
+semantic_055,MANUAL-seguranca-2026-4,b6f21ce42d93ff220e6c06d1,37,11,O usuário não deve apagar evidências.
+semantic_055,MANUAL-seguranca-2026-4,a61dcc132033b9626040f045,80,18,Contas sem utilização por 90 dias devem ser revisadas para possível desativação.
+semantic_055,MANUAL-seguranca-2026-4,75a2999881bed8040a776e56,43,11,A revisão não equivale à exclusão imediata.
+semantic_055,MANUAL-seguranca-2026-4,06ba9fbc163ae1fded382854,83,17,Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis.
+semantic_055,MANUAL-seguranca-2026-4,8910100f9cce89788686b3f1,79,17,Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+semantic_055,MANUAL-seguranca-2026-4,bf8d763d36949d0ac420eee3,56,11,A equipe de segurança trata incidentes em canal próprio.
+semantic_055,MANUAL-suprimentos-2026-5,369a489967cbcf0383208d0a,104,24,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada."
+semantic_055,MANUAL-suprimentos-2026-5,7dbe8c8dbbc81b41412b62cf,37,10,O menor preço não é o único critério.
+semantic_055,MANUAL-suprimentos-2026-5,e25f49dd6c6d7f392bb68de3,70,17,O fornecedor só pode receber novos pedidos após homologação cadastral.
+semantic_055,MANUAL-suprimentos-2026-5,0d4d87cdc6c681ece1f0c8c7,52,10,A equipe verifica documentação fiscal e integridade.
+semantic_055,MANUAL-suprimentos-2026-5,f14288cb04c994b2cbea34b3,94,20,A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada.
+semantic_055,MANUAL-suprimentos-2026-5,902781551ae2c6c982b99eaa,48,11,O caráter emergencial não elimina a homologação.
+semantic_055,MANUAL-governanca-2026-6,d694797401f959887955d7a2,94,20,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo.
+semantic_055,MANUAL-governanca-2026-6,ee97792bcbd42b695cdf3e8f,52,11,A retenção de outros registros segue tabela própria.
+semantic_055,MANUAL-governanca-2026-6,ae0ef747434f4e840808be43,86,16,A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+semantic_055,MANUAL-governanca-2026-6,95e0405516cf594513e70f4a,54,11,Versões antigas permanecem disponíveis para auditoria.
+semantic_055,MANUAL-governanca-2026-6,eb83105f9c88af55c4a52700,90,18,Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados.
+semantic_055,MANUAL-governanca-2026-6,e247efe160afa710a1ac0e4b,82,13,O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+semantic_055,MANUAL-governanca-2026-6,176b5b4c1410e7c7154fb136,74,19,Relatórios de auditoria interna são mantidos por sete anos após a emissão.
+semantic_055,MANUAL-governanca-2026-6,efe23411592ff31b0a398098,42,9,Registros de compras seguem prazo próprio.
+semantic_055,MANUAL-governanca-2026-6,6423b440e1454c03384892ee,69,13,O acesso a relatórios de auditoria depende de autorização específica.
+semantic_065,MANUAL-logistica-2024-1,27da3ef9dc3f0fded99a7a9c,101,24,Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido.
+semantic_065,MANUAL-logistica-2024-1,f6b93de8383d4adb7c691576,45,11,A comunicação de atraso é feita ao comprador.
+semantic_065,MANUAL-logistica-2024-1,dc6d6b6f145c384a44c0a540,63,15,Pedidos emergenciais tinham prazo de 72 horas após a liberação.
+semantic_065,MANUAL-logistica-2024-1,2e599922c69068733644bf6e,50,12,O prazo de pedidos comuns seguia política própria.
+semantic_065,MANUAL-logistica-2024-1,9e39faf1829406c6fa6717f9,85,18,Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.
+semantic_065,MANUAL-financeiro-2024-2,36315f137ac1d7a24a4ecbd0,85,19,O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação.
+semantic_065,MANUAL-financeiro-2024-2,50b3adbcd274ee2bfc3af2b1,32,9,A regra foi substituída em 2026.
+semantic_065,MANUAL-financeiro-2024-2,0f199915719121cb54e75811,80,17,Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização.
+semantic_065,MANUAL-financeiro-2024-2,199e7250e6c5e0f4d8895ddd,83,22,Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.
+semantic_065,MANUAL-logistica-2026-1,29aaf7ef93b3494c42c7671b,101,24,Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido.
+semantic_065,MANUAL-logistica-2026-1,3f1f6c9c72ffb54346e5e589,72,16,A equipe registra a previsão de chegada e comunica atrasos ao comprador.
+semantic_065,MANUAL-logistica-2026-1,78cfa63ab11d7b4985e00648,86,19,Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação.
+semantic_065,MANUAL-logistica-2026-1,c0265c5b3ccff40b2442dbc4,58,13,O prazo normal de entrega não se aplica a essa modalidade.
+semantic_065,MANUAL-logistica-2026-1,d8735a7c0578f3ac0979d316,95,21,O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional.
+semantic_065,MANUAL-logistica-2026-1,9f078835c8c1a43fbea22733,49,11,A confirmação do pedido não inicia essa contagem.
+semantic_065,MANUAL-logistica-2026-1,898ccb67ed705150472f9d93,91,23,O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção.
+semantic_065,MANUAL-logistica-2026-1,edd3f3b660714b2244508349,66,13,A transportadora não define o prazo de entrega do pedido original.
+semantic_065,MANUAL-logistica-2026-1,d04b07e8505df1413cef755e,101,23,"Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão."
+semantic_065,MANUAL-logistica-2026-1,cacf05d1bdea55fd5706143b,50,9,A multa contratual depende do contrato específico.
+semantic_065,MANUAL-logistica-2026-1,034974ba9dcb241b15b515f2,69,14,Alterações de rota devem ser registradas antes da chegada do veículo.
+semantic_065,MANUAL-logistica-2026-1,8f2f898d5d3aaa7d319594cd,62,13,O registro de rota não modifica o prazo contratual de entrega.
+semantic_065,MANUAL-logistica-2026-1,dfe485bf53f4d5477c745208,52,12,A placa e a transportadora devem constar no sistema.
+semantic_065,MANUAL-logistica-2026-1,a5593dd241fa5e6468554ff3,64,15,Materiais frágeis exigem embalagem reforçada e etiqueta visível.
+semantic_065,MANUAL-logistica-2026-1,61857a71d88b29240858269a,61,14,A inspeção verifica avarias antes de confirmar o recebimento.
+semantic_065,MANUAL-logistica-2026-1,a3bf732197341780b605dbf1,85,23,O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada.
+semantic_065,MANUAL-logistica-2026-1,e9ab0621f1b90c4f58860637,64,13,Esse prazo de recebimento não inclui o transporte do fornecedor.
+semantic_065,MANUAL-logistica-2026-1,fa0147610f85d0b13264c7e9,52,10,A entrega padrão é controlada por política distinta.
+semantic_065,MANUAL-logistica-2026-1,d776188b2e959da277b7af1c,71,14,Divergências de quantidade são registradas em formulário de ocorrência.
+semantic_065,MANUAL-financeiro-2026-2,b5f46dc8059fe3f33fb2c3c4,84,17,O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação.
+semantic_065,MANUAL-financeiro-2026-2,feac62e1cbf78eedc870d10d,66,16,Uma nota corrigida reinicia a contagem a partir da nova aprovação.
+semantic_065,MANUAL-financeiro-2026-2,9458a6e55064fee57ee788b9,90,22,Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada.
+semantic_065,MANUAL-financeiro-2026-2,1a2de8b22e225e2211c760ef,58,13,Não se confundem com o pagamento regular de notas fiscais.
+semantic_065,MANUAL-financeiro-2026-2,f444f3eac2a1eee567308b0b,100,26,Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes.
+semantic_065,MANUAL-financeiro-2026-2,8489bb86ca1528c297c5ce52,40,11,Reembolso não é pagamento de fornecedor.
+semantic_065,MANUAL-financeiro-2026-2,d81696e2ce02b246df967d88,79,18,Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção.
+semantic_065,MANUAL-financeiro-2026-2,c5d8b083fa8c0a8216b32501,60,16,É proibido pagar uma nota rejeitada antes de nova aprovação.
+semantic_065,MANUAL-financeiro-2026-2,1a93896ba11d8c5268fea94b,72,15,A conciliação bancária compara diariamente os lançamentos e os extratos.
+semantic_065,MANUAL-financeiro-2026-2,99810a33d823849db78fba03,65,16,Divergências devem ser investigadas antes do fechamento contábil.
+semantic_065,MANUAL-financeiro-2026-2,0e8d40fa83177487cc69ca9b,70,13,Pagamentos extraordinários exigem autorização da diretoria financeira.
+semantic_065,MANUAL-financeiro-2026-2,c37324ba729fd1950ee69a0f,63,11,O prazo de pagamento é definido individualmente na autorização.
+semantic_065,MANUAL-financeiro-2026-2,d43ad07d87bfecefa8c71db3,72,16,A previsão de pagamento de fornecedores é atualizada toda segunda-feira.
+semantic_065,MANUAL-financeiro-2026-2,ea5b4e1b688c8a29215252b0,93,20,O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação.
+semantic_065,MANUAL-financeiro-2026-2,5b0738581f44223f04b6ebca,56,13,A tesouraria publica projeções para os próximos 30 dias.
+semantic_065,MANUAL-estoque-2026-3,42cd12863dc923de4736891a,90,21,Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente.
+semantic_065,MANUAL-estoque-2026-3,0ebf83af546100a33a4375c6,37,9,Toda divergência deve ser registrada.
+semantic_065,MANUAL-estoque-2026-3,359eba5597ccbbbbf81ed5a9,42,10,O inventário geral ocorre uma vez por ano.
+semantic_065,MANUAL-estoque-2026-3,d554261869d3b5b8e4056e32,52,13,A contagem cíclica não substitui o inventário geral.
+semantic_065,MANUAL-estoque-2026-3,812f70ab9da4aea4003f43fd,72,17,"Produtos com validade seguem a regra primeiro a vencer, primeiro a sair."
+semantic_065,MANUAL-estoque-2026-3,376e2309ace6eaabe5a270fd,64,14,A data de entrada não tem prioridade sobre a data de vencimento.
+semantic_065,MANUAL-estoque-2026-3,04d5e77eb1e9d5b44fa398ba,81,18,Materiais danificados são segregados em área de quarentena até avaliação técnica.
+semantic_065,MANUAL-estoque-2026-3,210103026fdb382c8ebbff18,42,8,A liberação exige registro do responsável.
+semantic_065,MANUAL-estoque-2026-3,5b429df3a1a0a8309968de96,67,15,Toda movimentação de estoque deve registrar o lote e o responsável.
+semantic_065,MANUAL-estoque-2026-3,f6a3064b6ca63e51b7d4a561,55,10,A etiqueta externa não substitui o registro no sistema.
+semantic_065,MANUAL-seguranca-2026-4,dee1f00692c3216f4840c64c,85,18,A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos.
+semantic_065,MANUAL-seguranca-2026-4,3bb2a448d95c7cadfeee7287,33,9,A senha isolada não é suficiente.
+semantic_065,MANUAL-seguranca-2026-4,389312b5f3bc37e51c5c3748,90,17,"É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento."
+semantic_065,MANUAL-seguranca-2026-4,6bb3f7d6876bf1c68bae39e9,42,9,Contas de serviço seguem política própria.
+semantic_065,MANUAL-seguranca-2026-4,770f2354f437c8b7e6e56a95,110,23,Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação.
+semantic_065,MANUAL-seguranca-2026-4,cd3c59a4918cac62dd56319b,37,11,O usuário não deve apagar evidências.
+semantic_065,MANUAL-seguranca-2026-4,efc98894d47bdcc992855dfa,80,18,Contas sem utilização por 90 dias devem ser revisadas para possível desativação.
+semantic_065,MANUAL-seguranca-2026-4,3457893578ec61a30427e230,43,11,A revisão não equivale à exclusão imediata.
+semantic_065,MANUAL-seguranca-2026-4,5557f7c6c7f6d47ae2ad117d,83,17,Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis.
+semantic_065,MANUAL-seguranca-2026-4,68c0f0216cf7bfd25c279a28,79,17,Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum.
+semantic_065,MANUAL-seguranca-2026-4,9f03c12311bae2a9c2e28cc1,56,11,A equipe de segurança trata incidentes em canal próprio.
+semantic_065,MANUAL-suprimentos-2026-5,ae8ac7141a2f34370bef4d15,104,24,"Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada."
+semantic_065,MANUAL-suprimentos-2026-5,941d1076d8346d7ff4a77d2f,37,10,O menor preço não é o único critério.
+semantic_065,MANUAL-suprimentos-2026-5,522a3ba03747f08181f7a66f,70,17,O fornecedor só pode receber novos pedidos após homologação cadastral.
+semantic_065,MANUAL-suprimentos-2026-5,f4a0f3f1de5cafd37949860e,52,10,A equipe verifica documentação fiscal e integridade.
+semantic_065,MANUAL-suprimentos-2026-5,a56dee39fabfdca19e091878,94,20,A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada.
+semantic_065,MANUAL-suprimentos-2026-5,3fbf93153fa1d211599ec797,48,11,O caráter emergencial não elimina a homologação.
+semantic_065,MANUAL-governanca-2026-6,476fe71416c96418ce31aaf7,94,20,Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo.
+semantic_065,MANUAL-governanca-2026-6,e30e888ca3e9d89e4ece6c40,52,11,A retenção de outros registros segue tabela própria.
+semantic_065,MANUAL-governanca-2026-6,e63022f07a166aa41b646dc8,86,16,A publicação de nova política substitui a versão anterior na data de entrada em vigor.
+semantic_065,MANUAL-governanca-2026-6,4bd0c2a2ad99e824be58d1e5,54,11,Versões antigas permanecem disponíveis para auditoria.
+semantic_065,MANUAL-governanca-2026-6,f7989878bed8fedc8b70f02a,90,18,Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados.
+semantic_065,MANUAL-governanca-2026-6,745f2b7cab87e764081ae3c7,82,13,O acesso ao departamento não concede automaticamente acesso a todos os documentos.
+semantic_065,MANUAL-governanca-2026-6,8738aff0650aeb3e6b5c138a,74,19,Relatórios de auditoria interna são mantidos por sete anos após a emissão.
+semantic_065,MANUAL-governanca-2026-6,2f20d7e57a7ede5eda0c2617,42,9,Registros de compras seguem prazo próprio.
+semantic_065,MANUAL-governanca-2026-6,27036956fb25aaf9719ae52d,69,13,O acesso a relatórios de auditoria depende de autorização específica.

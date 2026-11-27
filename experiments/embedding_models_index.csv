@@ -1,0 +1,4 @@
+﻿model,model_id,dimensions,indexed_chunks,vector_storage_kb,index_embedding_ms,truncated_documents
+baseline,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,384,36,55.296,480.451,0
+e5_small,intfloat/multilingual-e5-small,384,36,55.296,478.965,0
+distiluse,sentence-transformers/distiluse-base-multilingual-cased-v2,512,36,73.728,822.213,0

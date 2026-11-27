@@ -1,0 +1,205 @@
+﻿question_id,question,kind,method,k,eligible,actual_k,answerable,candidate_all_evidence,before_Hit@1,before_AllEvidence@3,Hit@1,Hit@3,AllEvidence@3,EvidenceCoverage@3,retrieval_ms,rerank_ms,stage_ms,top1_ce
+Q01,Quanto tempo tenho de esperar pela chegada de um pedido comum?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,28.997,111.528,140.524,3.1411194801330566
+Q01,Quanto tempo tenho de esperar pela chegada de um pedido comum?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,28.997,178.756,207.752,3.1411187648773193
+Q01,Quanto tempo tenho de esperar pela chegada de um pedido comum?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,28.997,337.191,366.187,3.1411187648773193
+Q01,Quanto tempo tenho de esperar pela chegada de um pedido comum?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,33.986,118.826,152.811,3.1411194801330566
+Q01,Quanto tempo tenho de esperar pela chegada de um pedido comum?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,33.986,227.915,261.901,3.1411187648773193
+Q01,Quanto tempo tenho de esperar pela chegada de um pedido comum?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,33.986,311.14,345.125,3.1411187648773193
+Q02,Qual o limite para receber material de uma compra emergencial?,parafrase,vector,10,33,10,True,1,0,1,1,1,1,1.0,31.744,167.106,198.849,0.6050423979759216
+Q02,Qual o limite para receber material de uma compra emergencial?,parafrase,vector,20,33,20,True,1,0,1,1,1,1,1.0,31.744,322.799,354.542,0.6050423979759216
+Q02,Qual o limite para receber material de uma compra emergencial?,parafrase,hybrid_rrf,5,33,5,True,0,0,0,0,0,0,0.0,33.384,105.449,138.832,-2.8198211193084717
+Q02,Qual o limite para receber material de uma compra emergencial?,parafrase,hybrid_rrf,10,33,10,True,0,0,0,0,0,0,0.0,33.384,154.799,188.182,-2.5682928562164307
+Q02,Qual o limite para receber material de uma compra emergencial?,parafrase,hybrid_rrf,20,33,20,True,1,0,0,1,1,1,1.0,33.384,348.535,381.918,0.6050423979759216
+Q02,Qual o limite para receber material de uma compra emergencial?,parafrase,vector,5,33,5,True,1,0,1,1,1,1,1.0,31.744,108.424,140.167,0.6050402522087097
+Q03,De que marco começa a contagem para trazer insumos do exterior?,parafrase,vector,20,33,20,True,1,0,1,1,1,1,1.0,29.866,320.529,350.395,-0.7442494630813599
+Q03,De que marco começa a contagem para trazer insumos do exterior?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,31.594,107.794,139.387,-0.7442473769187927
+Q03,De que marco começa a contagem para trazer insumos do exterior?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,31.594,178.996,210.589,-0.7442494630813599
+Q03,De que marco começa a contagem para trazer insumos do exterior?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,31.594,325.54,357.133,-0.7442504167556763
+Q03,De que marco começa a contagem para trazer insumos do exterior?,parafrase,vector,5,33,5,True,1,0,1,1,1,1,1.0,29.866,103.626,133.492,-0.7442473769187927
+Q03,De que marco começa a contagem para trazer insumos do exterior?,parafrase,vector,10,33,10,True,1,0,1,1,1,1,1.0,29.866,168.888,198.754,-0.7442494630813599
+Q04,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",historica,hybrid_rrf,5,6,5,True,1,1,1,1,1,1,1.0,34.767,109.923,144.69,1.9025830030441284
+Q04,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",historica,hybrid_rrf,10,6,6,True,1,1,1,1,1,1,1.0,34.767,116.822,151.59,1.9025830030441284
+Q04,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",historica,hybrid_rrf,20,6,6,True,1,1,1,1,1,1,1.0,34.767,116.298,151.065,1.9025830030441284
+Q04,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",historica,vector,5,6,5,True,1,1,1,1,1,1,1.0,34.206,104.498,138.704,1.9025830030441284
+Q04,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",historica,vector,10,6,6,True,1,1,1,1,1,1,1.0,34.206,128.168,162.374,1.9025830030441284
+Q04,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",historica,vector,20,6,6,True,1,1,1,1,1,1,1.0,34.206,126.87,161.077,1.9025830030441284
+Q05,Até quando posso solicitar o retorno de mercadoria recusada?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,34.654,175.034,209.688,2.5713350772857666
+Q05,Até quando posso solicitar o retorno de mercadoria recusada?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,34.654,325.25,359.904,2.5713350772857666
+Q05,Até quando posso solicitar o retorno de mercadoria recusada?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,32.954,100.168,133.122,2.5713369846343994
+Q05,Até quando posso solicitar o retorno de mercadoria recusada?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,32.954,185.968,218.922,2.5713350772857666
+Q05,Até quando posso solicitar o retorno de mercadoria recusada?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,32.954,330.288,363.242,2.5713350772857666
+Q05,Até quando posso solicitar o retorno de mercadoria recusada?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,34.654,119.891,154.545,2.5713374614715576
+Q06,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?,parafrase,hybrid_rrf,20,33,20,True,1,0,1,1,1,1,1.0,31.743,344.804,376.547,-1.795894980430603
+Q06,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,30.054,129.472,159.526,-1.7958952188491821
+Q06,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,30.054,184.799,214.853,-1.795894980430603
+Q06,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,30.054,347.001,377.055,-1.795894980430603
+Q06,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?,parafrase,hybrid_rrf,5,33,5,True,1,0,1,1,1,1,1.0,31.743,125.79,157.533,-1.7958952188491821
+Q06,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?,parafrase,hybrid_rrf,10,33,10,True,1,0,1,1,1,1,1.0,31.743,185.187,216.931,-1.7958948612213135
+Q07,Mudar o caminho do caminhão muda a data contratada?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,28.027,119.71,147.736,-0.7240472435951233
+Q07,Mudar o caminho do caminhão muda a data contratada?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,28.027,193.8,221.827,-0.7240475416183472
+Q07,Mudar o caminho do caminhão muda a data contratada?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,28.027,337.687,365.713,-0.7240475416183472
+Q07,Mudar o caminho do caminhão muda a data contratada?,parafrase,hybrid_rrf,5,33,5,True,1,0,1,1,1,1,1.0,29.296,123.961,153.257,-0.7240472435951233
+Q07,Mudar o caminho do caminhão muda a data contratada?,parafrase,hybrid_rrf,10,33,10,True,1,0,1,1,1,1,1.0,29.296,186.273,215.569,-0.7240475416183472
+Q07,Mudar o caminho do caminhão muda a data contratada?,parafrase,hybrid_rrf,20,33,20,True,1,0,1,1,1,1,1.0,29.296,351.803,381.1,-0.7240475416183472
+Q08,Como proteger produtos que quebram facilmente durante o envio?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,29.699,176.356,206.055,-4.200736045837402
+Q08,Como proteger produtos que quebram facilmente durante o envio?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,29.699,319.156,348.855,-4.200736045837402
+Q08,Como proteger produtos que quebram facilmente durante o envio?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,31.32,100.965,132.284,-4.200736045837402
+Q08,Como proteger produtos que quebram facilmente durante o envio?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,31.32,172.971,204.291,-4.200737476348877
+Q08,Como proteger produtos que quebram facilmente durante o envio?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,31.32,327.191,358.51,-4.200736045837402
+Q08,Como proteger produtos que quebram facilmente durante o envio?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,29.699,101.054,130.754,-4.200736045837402
+Q09,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?,parafrase,vector,20,33,20,True,1,0,0,1,1,1,1.0,28.108,372.169,400.277,-1.3034343719482422
+Q09,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?,parafrase,hybrid_rrf,5,33,5,True,1,0,1,1,1,1,1.0,29.845,134.417,164.262,-1.3034322261810303
+Q09,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?,parafrase,hybrid_rrf,10,33,10,True,1,0,1,1,1,1,1.0,29.845,201.205,231.051,-1.3034343719482422
+Q09,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?,parafrase,hybrid_rrf,20,33,20,True,1,0,1,1,1,1,1.0,29.845,371.068,400.913,-1.3034343719482422
+Q09,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?,parafrase,vector,5,33,5,True,0,0,0,0,0,0,0.0,28.108,125.689,153.797,-1.8115733861923218
+Q09,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?,parafrase,vector,10,33,10,True,1,0,0,1,1,1,1.0,28.108,204.005,232.113,-1.3034343719482422
+Q10,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",historica,hybrid_rrf,5,6,5,True,1,1,1,1,1,1,1.0,27.151,111.549,138.701,1.9470722675323486
+Q10,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",historica,hybrid_rrf,10,6,6,True,1,1,1,1,1,1,1.0,27.151,154.258,181.41,1.9470722675323486
+Q10,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",historica,hybrid_rrf,20,6,6,True,1,1,1,1,1,1,1.0,27.151,118.488,145.64,1.9470722675323486
+Q10,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",historica,vector,5,6,5,True,1,1,1,1,1,1,1.0,26.625,108.501,135.126,1.9470722675323486
+Q10,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",historica,vector,10,6,6,True,1,1,1,1,1,1,1.0,26.625,120.745,147.37,1.9470722675323486
+Q10,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",historica,vector,20,6,6,True,1,1,1,1,1,1,1.0,26.625,125.334,151.959,1.9470722675323486
+Q11,Qual o intervalo para liquidar antecipações previstas em contrato?,parafrase,hybrid_rrf,10,33,10,True,1,0,0,1,1,1,1.0,27.459,189.563,217.022,2.02290415763855
+Q11,Qual o intervalo para liquidar antecipações previstas em contrato?,parafrase,hybrid_rrf,20,33,20,True,1,0,0,1,1,1,1.0,27.459,341.448,368.907,2.02290415763855
+Q11,Qual o intervalo para liquidar antecipações previstas em contrato?,parafrase,vector,5,33,5,True,1,0,1,1,1,1,1.0,25.489,122.697,148.186,2.0229060649871826
+Q11,Qual o intervalo para liquidar antecipações previstas em contrato?,parafrase,vector,10,33,10,True,1,0,1,1,1,1,1.0,25.489,190.1,215.59,2.02290415763855
+Q11,Qual o intervalo para liquidar antecipações previstas em contrato?,parafrase,vector,20,33,20,True,1,0,1,1,1,1,1.0,25.489,340.093,365.583,2.022907018661499
+Q11,Qual o intervalo para liquidar antecipações previstas em contrato?,parafrase,hybrid_rrf,5,33,5,True,1,0,0,1,1,1,1.0,27.459,125.24,152.699,2.0229060649871826
+Q12,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,31.574,353.588,385.162,-2.215702533721924
+Q12,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,29.818,104.299,134.117,-2.2157034873962402
+Q12,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,29.818,192.67,222.487,-2.2157037258148193
+Q12,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,29.818,336.933,366.75,-2.215702533721924
+Q12,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,31.574,127.741,159.315,-2.2157018184661865
+Q12,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,31.574,185.334,216.908,-2.215703248977661
+Q13,Uma NF recusada pode ser quitada antes de ser aceita novamente?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,20.651,108.398,129.05,-1.4185644388198853
+Q13,Uma NF recusada pode ser quitada antes de ser aceita novamente?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,20.651,183.412,204.064,-1.4185640811920166
+Q13,Uma NF recusada pode ser quitada antes de ser aceita novamente?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,20.651,353.239,373.89,-1.4185633659362793
+Q13,Uma NF recusada pode ser quitada antes de ser aceita novamente?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,22.081,103.956,126.037,-1.4185631275177002
+Q13,Uma NF recusada pode ser quitada antes de ser aceita novamente?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,22.081,200.578,222.659,-1.4185640811920166
+Q13,Uma NF recusada pode ser quitada antes de ser aceita novamente?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,22.081,348.925,371.006,-1.4185633659362793
+Q14,Quem autoriza desembolsos fora da rotina?,parafrase,vector,10,33,10,True,1,0,0,1,1,1,1.0,26.979,156.21,183.189,-1.2331061363220215
+Q14,Quem autoriza desembolsos fora da rotina?,parafrase,vector,20,33,20,True,1,0,0,1,1,1,1.0,26.979,327.238,354.217,-1.2331061363220215
+Q14,Quem autoriza desembolsos fora da rotina?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,28.538,105.189,133.727,-1.233107089996338
+Q14,Quem autoriza desembolsos fora da rotina?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,28.538,162.881,191.419,-1.2331061363220215
+Q14,Quem autoriza desembolsos fora da rotina?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,28.538,333.195,361.733,-1.2331061363220215
+Q14,Quem autoriza desembolsos fora da rotina?,parafrase,vector,5,33,5,True,1,0,0,1,1,1,1.0,26.979,96.932,123.911,-1.233107089996338
+Q15,Com que frequência se checam os extratos contra os lançamentos?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,25.93,351.856,377.786,0.5035268664360046
+Q15,Com que frequência se checam os extratos contra os lançamentos?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,27.577,131.201,158.778,0.5035262703895569
+Q15,Com que frequência se checam os extratos contra os lançamentos?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,27.577,190.817,218.394,0.5035277605056763
+Q15,Com que frequência se checam os extratos contra os lançamentos?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,27.577,384.614,412.191,0.5035268664360046
+Q15,Com que frequência se checam os extratos contra os lançamentos?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,25.93,135.311,161.241,0.5035262703895569
+Q15,Com que frequência se checam os extratos contra os lançamentos?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,25.93,235.103,261.033,0.5035277605056763
+Q16,Qual a periodicidade da contagem de itens que saem muito e dos outros?,multi_evidencia,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,42.09,133.395,175.485,0.8798931241035461
+Q16,Qual a periodicidade da contagem de itens que saem muito e dos outros?,multi_evidencia,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,42.09,243.279,285.369,0.8798932433128357
+Q16,Qual a periodicidade da contagem de itens que saem muito e dos outros?,multi_evidencia,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,42.09,412.99,455.08,0.8798932433128357
+Q16,Qual a periodicidade da contagem de itens que saem muito e dos outros?,multi_evidencia,vector,5,33,5,True,1,1,1,1,1,1,1.0,39.791,126.94,166.731,0.8798931241035461
+Q16,Qual a periodicidade da contagem de itens que saem muito e dos outros?,multi_evidencia,vector,10,33,10,True,1,1,1,1,1,1,1.0,39.791,213.853,253.643,0.8798931241035461
+Q16,Qual a periodicidade da contagem de itens que saem muito e dos outros?,multi_evidencia,vector,20,33,20,True,1,1,1,1,1,1,1.0,39.791,413.807,453.598,0.8798932433128357
+Q17,De quanto em quanto tempo acontece o levantamento integral do estoque?,parafrase,hybrid_rrf,10,33,10,True,0,0,0,0,0,0,0.0,31.83,195.247,227.077,-1.1334960460662842
+Q17,De quanto em quanto tempo acontece o levantamento integral do estoque?,parafrase,hybrid_rrf,20,33,20,True,1,0,0,0,1,1,1.0,31.83,379.224,411.054,-1.1334962844848633
+Q17,De quanto em quanto tempo acontece o levantamento integral do estoque?,parafrase,vector,5,33,5,True,0,0,0,0,0,0,0.0,29.796,141.033,170.829,-2.3830630779266357
+Q17,De quanto em quanto tempo acontece o levantamento integral do estoque?,parafrase,vector,10,33,10,True,1,0,0,0,1,1,1.0,29.796,199.632,229.428,-1.1334960460662842
+Q17,De quanto em quanto tempo acontece o levantamento integral do estoque?,parafrase,vector,20,33,20,True,1,0,0,0,1,1,1.0,29.796,382.26,412.056,-1.1334962844848633
+Q17,De quanto em quanto tempo acontece o levantamento integral do estoque?,parafrase,hybrid_rrf,5,33,5,True,0,0,0,0,0,0,0.0,31.83,131.897,163.727,-2.3830630779266357
+Q18,"Na expedição de perecíveis, qual produto deve sair antes?",parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,31.752,394.252,426.004,1.388132095336914
+Q18,"Na expedição de perecíveis, qual produto deve sair antes?",parafrase,vector,5,33,5,True,1,0,1,1,1,1,1.0,29.754,127.567,157.322,1.3881322145462036
+Q18,"Na expedição de perecíveis, qual produto deve sair antes?",parafrase,vector,10,33,10,True,1,0,1,1,1,1,1.0,29.754,217.621,247.375,1.388131856918335
+Q18,"Na expedição de perecíveis, qual produto deve sair antes?",parafrase,vector,20,33,20,True,1,0,1,1,1,1,1.0,29.754,383.67,413.424,1.388132095336914
+Q18,"Na expedição de perecíveis, qual produto deve sair antes?",parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,31.752,131.368,163.12,1.3881322145462036
+Q18,"Na expedição de perecíveis, qual produto deve sair antes?",parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,31.752,208.848,240.6,1.388131856918335
+Q19,Para onde vão mercadorias estragadas enquanto aguardam decisão?,parafrase,vector,5,33,5,True,1,0,0,1,1,1,1.0,33.056,127.423,160.479,-4.718315124511719
+Q19,Para onde vão mercadorias estragadas enquanto aguardam decisão?,parafrase,vector,10,33,10,True,1,0,0,0,1,1,1.0,33.056,216.314,249.37,-4.456430912017822
+Q19,Para onde vão mercadorias estragadas enquanto aguardam decisão?,parafrase,vector,20,33,20,True,1,0,0,0,1,1,1.0,33.056,388.054,421.11,-4.456430912017822
+Q19,Para onde vão mercadorias estragadas enquanto aguardam decisão?,parafrase,hybrid_rrf,5,33,5,True,0,0,0,0,0,0,0.0,35.06,123.468,158.527,-5.102207660675049
+Q19,Para onde vão mercadorias estragadas enquanto aguardam decisão?,parafrase,hybrid_rrf,10,33,10,True,1,0,0,1,1,1,1.0,35.06,207.754,242.814,-4.71831750869751
+Q19,Para onde vão mercadorias estragadas enquanto aguardam decisão?,parafrase,hybrid_rrf,20,33,20,True,1,0,0,0,1,1,1.0,35.06,369.837,404.897,-4.456430912017822
+Q20,Quais dados identificam cada movimentação de mercadoria?,parafrase,vector,10,33,10,True,1,0,0,1,1,1,1.0,28.849,186.363,215.212,-0.667661726474762
+Q20,Quais dados identificam cada movimentação de mercadoria?,parafrase,vector,20,33,20,True,1,0,0,1,1,1,1.0,28.849,374.452,403.302,-0.6676614880561829
+Q20,Quais dados identificam cada movimentação de mercadoria?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,30.764,128.284,159.048,-0.6676624417304993
+Q20,Quais dados identificam cada movimentação de mercadoria?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,30.764,208.933,239.698,-0.6676647663116455
+Q20,Quais dados identificam cada movimentação de mercadoria?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,30.764,377.084,407.848,-0.6676614880561829
+Q20,Quais dados identificam cada movimentação de mercadoria?,parafrase,vector,5,33,5,True,0,0,0,0,0,0,0.0,28.849,118.924,147.773,-4.274350166320801
+Q21,Uma senha sozinha basta para trabalhar nos sistemas de casa?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,26.833,345.613,372.445,-0.9331701993942261
+Q21,Uma senha sozinha basta para trabalhar nos sistemas de casa?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,28.415,118.669,147.084,-0.9331713914871216
+Q21,Uma senha sozinha basta para trabalhar nos sistemas de casa?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,28.415,188.315,216.73,-0.933170735836029
+Q21,Uma senha sozinha basta para trabalhar nos sistemas de casa?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,28.415,385.103,413.518,-0.9331701993942261
+Q21,Uma senha sozinha basta para trabalhar nos sistemas de casa?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,26.833,127.953,154.786,-0.9331713914871216
+Q21,Uma senha sozinha basta para trabalhar nos sistemas de casa?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,26.833,205.964,232.797,-0.933170735836029
+Q22,Posso emprestar meu login a um colega?,parafrase,hybrid_rrf,5,33,5,True,0,0,0,0,0,0,0.0,28.016,121.583,149.599,-4.270265102386475
+Q22,Posso emprestar meu login a um colega?,parafrase,hybrid_rrf,10,33,10,True,0,0,0,0,0,0,0.0,28.016,193.161,221.177,-4.270264625549316
+Q22,Posso emprestar meu login a um colega?,parafrase,hybrid_rrf,20,33,20,True,1,0,0,1,1,1,1.0,28.016,367.341,395.357,-2.8720271587371826
+Q22,Posso emprestar meu login a um colega?,parafrase,vector,5,33,5,True,1,0,1,1,1,1,1.0,26.01,127.791,153.8,-2.872026205062866
+Q22,Posso emprestar meu login a um colega?,parafrase,vector,10,33,10,True,1,0,1,1,1,1,1.0,26.01,191.625,217.635,-2.8720266819000244
+Q22,Posso emprestar meu login a um colega?,parafrase,vector,20,33,20,True,1,0,1,1,1,1,1.0,26.01,363.926,389.936,-2.8720271587371826
+Q23,Quanto tempo tenho para avisar sobre suspeita de invasão?,parafrase,hybrid_rrf,10,33,10,True,1,0,1,1,1,1,1.0,30.333,205.698,236.031,-0.9830933809280396
+Q23,Quanto tempo tenho para avisar sobre suspeita de invasão?,parafrase,hybrid_rrf,20,33,20,True,1,0,1,1,1,1,1.0,30.333,392.151,422.484,-0.9830933809280396
+Q23,Quanto tempo tenho para avisar sobre suspeita de invasão?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,28.319,138.828,167.147,-0.983093798160553
+Q23,Quanto tempo tenho para avisar sobre suspeita de invasão?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,28.319,213.162,241.48,-0.9830933809280396
+Q23,Quanto tempo tenho para avisar sobre suspeita de invasão?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,28.319,396.032,424.35,-0.9830936789512634
+Q23,Quanto tempo tenho para avisar sobre suspeita de invasão?,parafrase,hybrid_rrf,5,33,5,True,1,0,1,1,1,1,1.0,30.333,133.636,163.969,-0.983093798160553
+Q24,Depois de quanto tempo sem uso uma conta passa por análise de desativação?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,32.049,406.59,438.639,7.729449272155762
+Q24,Depois de quanto tempo sem uso uma conta passa por análise de desativação?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,29.933,119.971,149.905,7.729450225830078
+Q24,Depois de quanto tempo sem uso uma conta passa por análise de desativação?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,29.933,210.022,239.955,7.729449272155762
+Q24,Depois de quanto tempo sem uso uma conta passa por análise de desativação?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,29.933,404.365,434.299,7.72944974899292
+Q24,Depois de quanto tempo sem uso uma conta passa por análise de desativação?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,32.049,133.001,165.05,7.729450225830078
+Q24,Depois de quanto tempo sem uso uma conta passa por análise de desativação?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,32.049,219.207,251.256,7.7294487953186035
+Q25,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,33.239,139.719,172.958,-1.200214147567749
+Q25,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,33.239,220.565,253.804,-1.2002153396606445
+Q25,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,33.239,398.424,431.663,-1.2002153396606445
+Q25,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,35.469,135.47,170.939,-1.200214147567749
+Q25,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,35.469,226.332,261.801,-1.2002146244049072
+Q25,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,35.469,412.126,447.595,-1.2002153396606445
+Q26,O que precisa acontecer antes de contratar um fornecedor novo?,parafrase,vector,10,33,10,True,1,0,1,1,1,1,1.0,20.916,202.548,223.464,-1.2800307273864746
+Q26,O que precisa acontecer antes de contratar um fornecedor novo?,parafrase,vector,20,33,20,True,1,0,1,1,1,1,1.0,20.916,367.266,388.182,-1.2800326347351074
+Q26,O que precisa acontecer antes de contratar um fornecedor novo?,parafrase,hybrid_rrf,5,33,5,True,1,0,0,1,1,1,1.0,22.434,129.452,151.886,-1.280032753944397
+Q26,O que precisa acontecer antes de contratar um fornecedor novo?,parafrase,hybrid_rrf,10,33,10,True,1,0,0,1,1,1,1.0,22.434,193.8,216.234,-1.2800326347351074
+Q26,O que precisa acontecer antes de contratar um fornecedor novo?,parafrase,hybrid_rrf,20,33,20,True,1,0,0,1,1,1,1.0,22.434,380.023,402.457,-1.2800333499908447
+Q26,O que precisa acontecer antes de contratar um fornecedor novo?,parafrase,vector,5,33,5,True,1,0,1,1,1,1,1.0,20.916,141.163,162.079,-1.280032753944397
+Q27,Quais condições permitem dispensar orçamento em uma aquisição urgente?,parafrase,vector,20,33,20,True,1,0,0,1,1,1,1.0,30.568,384.505,415.073,2.5544419288635254
+Q27,Quais condições permitem dispensar orçamento em uma aquisição urgente?,parafrase,hybrid_rrf,5,33,5,True,1,0,1,1,1,1,1.0,32.592,127.009,159.601,2.5544397830963135
+Q27,Quais condições permitem dispensar orçamento em uma aquisição urgente?,parafrase,hybrid_rrf,10,33,10,True,1,0,1,1,1,1,1.0,32.592,196.066,228.658,2.5544419288635254
+Q27,Quais condições permitem dispensar orçamento em uma aquisição urgente?,parafrase,hybrid_rrf,20,33,20,True,1,0,1,1,1,1,1.0,32.592,365.581,398.173,2.5544419288635254
+Q27,Quais condições permitem dispensar orçamento em uma aquisição urgente?,parafrase,vector,5,33,5,True,1,0,0,1,1,1,1.0,30.568,133.544,164.113,2.5544397830963135
+Q27,Quais condições permitem dispensar orçamento em uma aquisição urgente?,parafrase,vector,10,33,10,True,1,0,0,1,1,1,1.0,30.568,222.935,253.503,2.5544419288635254
+Q28,Por quanto tempo ficam arquivados os registros de aceite de compras?,parafrase,hybrid_rrf,5,33,5,True,1,1,1,1,1,1,1.0,32.349,149.839,182.188,5.320303440093994
+Q28,Por quanto tempo ficam arquivados os registros de aceite de compras?,parafrase,hybrid_rrf,10,33,10,True,1,1,1,1,1,1,1.0,32.349,218.729,251.078,5.320302963256836
+Q28,Por quanto tempo ficam arquivados os registros de aceite de compras?,parafrase,hybrid_rrf,20,33,20,True,1,1,1,1,1,1,1.0,32.349,374.493,406.841,5.3203020095825195
+Q28,Por quanto tempo ficam arquivados os registros de aceite de compras?,parafrase,vector,5,33,5,True,1,1,1,1,1,1,1.0,30.31,126.23,156.541,5.320303440093994
+Q28,Por quanto tempo ficam arquivados os registros de aceite de compras?,parafrase,vector,10,33,10,True,1,1,1,1,1,1,1.0,30.31,206.105,236.415,5.320302963256836
+Q28,Por quanto tempo ficam arquivados os registros de aceite de compras?,parafrase,vector,20,33,20,True,1,1,1,1,1,1,1.0,30.31,381.668,411.978,5.3203020095825195
+Q29,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?,multi_evidencia,hybrid_rrf,10,33,10,True,0,0,0,1,1,0,0.5,32.474,228.009,260.483,-0.2861366868019104
+Q29,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?,multi_evidencia,hybrid_rrf,20,33,20,True,1,0,0,1,1,1,1.0,32.474,415.305,447.779,0.45011359453201294
+Q29,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?,multi_evidencia,vector,5,33,5,True,1,1,1,1,1,1,1.0,30.346,131.093,161.44,0.4501149356365204
+Q29,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?,multi_evidencia,vector,10,33,10,True,1,1,1,1,1,1,1.0,30.346,216.692,247.038,0.45011359453201294
+Q29,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?,multi_evidencia,vector,20,33,20,True,1,1,1,1,1,1,1.0,30.346,398.289,428.635,0.45011359453201294
+Q29,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?,multi_evidencia,hybrid_rrf,5,33,5,True,0,0,0,1,1,0,0.5,32.474,146.981,179.455,-0.2861359119415283
+Q30,Como se define a vigência de uma política e quem pode receber documentos confidenciais?,multi_evidencia,hybrid_rrf,20,33,20,True,1,1,0,1,1,1,1.0,34.317,410.582,444.899,-2.8853695392608643
+Q30,Como se define a vigência de uma política e quem pode receber documentos confidenciais?,multi_evidencia,vector,5,33,5,True,0,0,0,1,1,0,0.5,32.212,143.713,175.925,-2.8853702545166016
+Q30,Como se define a vigência de uma política e quem pode receber documentos confidenciais?,multi_evidencia,vector,10,33,10,True,0,0,0,1,1,0,0.5,32.212,214.8,247.011,-2.8853695392608643
+Q30,Como se define a vigência de uma política e quem pode receber documentos confidenciais?,multi_evidencia,vector,20,33,20,True,1,0,0,1,1,1,1.0,32.212,395.696,427.908,-2.8853695392608643
+Q30,Como se define a vigência de uma política e quem pode receber documentos confidenciais?,multi_evidencia,hybrid_rrf,5,33,5,True,0,1,0,1,1,0,0.5,34.317,142.997,177.314,-2.8853702545166016
+Q30,Como se define a vigência de uma política e quem pode receber documentos confidenciais?,multi_evidencia,hybrid_rrf,10,33,10,True,1,1,0,1,1,1,1.0,34.317,206.862,241.179,-2.8853695392608643
+Q31,Qual o percentual de multa por atraso na entrega?,sem_resposta,vector,5,33,5,False,,,,,,,,20.776,118.852,139.628,-2.0410611629486084
+Q31,Qual o percentual de multa por atraso na entrega?,sem_resposta,vector,10,33,10,False,,,,,,,,20.776,204.071,224.848,-2.041060447692871
+Q31,Qual o percentual de multa por atraso na entrega?,sem_resposta,vector,20,33,20,False,,,,,,,,20.776,375.185,395.962,-2.041060447692871
+Q31,Qual o percentual de multa por atraso na entrega?,sem_resposta,hybrid_rrf,5,33,5,False,,,,,,,,22.248,128.683,150.932,-2.0410611629486084
+Q31,Qual o percentual de multa por atraso na entrega?,sem_resposta,hybrid_rrf,10,33,10,False,,,,,,,,22.248,205.365,227.613,-2.041060447692871
+Q31,Qual o percentual de multa por atraso na entrega?,sem_resposta,hybrid_rrf,20,33,20,False,,,,,,,,22.248,389.775,412.024,-2.041060447692871
+Q32,Qual o valor máximo de reembolso de hotel por diária?,sem_resposta,vector,10,33,10,False,,,,,,,,30.343,215.472,245.815,-3.495110273361206
+Q32,Qual o valor máximo de reembolso de hotel por diária?,sem_resposta,vector,20,33,20,False,,,,,,,,30.343,381.398,411.741,-3.495109796524048
+Q32,Qual o valor máximo de reembolso de hotel por diária?,sem_resposta,hybrid_rrf,5,33,5,False,,,,,,,,32.41,137.99,170.4,-6.746118545532227
+Q32,Qual o valor máximo de reembolso de hotel por diária?,sem_resposta,hybrid_rrf,10,33,10,False,,,,,,,,32.41,218.447,250.857,-6.036948204040527
+Q32,Qual o valor máximo de reembolso de hotel por diária?,sem_resposta,hybrid_rrf,20,33,20,False,,,,,,,,32.41,389.287,421.696,-3.495109796524048
+Q32,Qual o valor máximo de reembolso de hotel por diária?,sem_resposta,vector,5,33,5,False,,,,,,,,30.343,142.61,172.953,-5.397231101989746
+Q33,Qual a marca de aplicativo exigida para autenticação multifator?,sem_resposta,vector,20,33,20,False,,,,,,,,28.696,369.756,398.452,0.15114358067512512
+Q33,Qual a marca de aplicativo exigida para autenticação multifator?,sem_resposta,hybrid_rrf,5,33,5,False,,,,,,,,30.686,124.743,155.428,0.15114259719848633
+Q33,Qual a marca de aplicativo exigida para autenticação multifator?,sem_resposta,hybrid_rrf,10,33,10,False,,,,,,,,30.686,202.979,233.665,0.15114372968673706
+Q33,Qual a marca de aplicativo exigida para autenticação multifator?,sem_resposta,hybrid_rrf,20,33,20,False,,,,,,,,30.686,380.19,410.875,0.15114358067512512
+Q33,Qual a marca de aplicativo exigida para autenticação multifator?,sem_resposta,vector,5,33,5,False,,,,,,,,28.696,111.503,140.199,0.15114259719848633
+Q33,Qual a marca de aplicativo exigida para autenticação multifator?,sem_resposta,vector,10,33,10,False,,,,,,,,28.696,194.183,222.879,0.15114372968673706
+Q34,Quantos reais custa a homologação cadastral?,sem_resposta,hybrid_rrf,5,33,5,False,,,,,,,,32.328,113.111,145.439,-5.951147079467773
+Q34,Quantos reais custa a homologação cadastral?,sem_resposta,hybrid_rrf,10,33,10,False,,,,,,,,32.328,207.777,240.105,-5.951148509979248
+Q34,Quantos reais custa a homologação cadastral?,sem_resposta,hybrid_rrf,20,33,20,False,,,,,,,,32.328,370.36,402.688,-3.394742727279663
+Q34,Quantos reais custa a homologação cadastral?,sem_resposta,vector,5,33,5,False,,,,,,,,30.437,112.381,142.818,-3.394742012023926
+Q34,Quantos reais custa a homologação cadastral?,sem_resposta,vector,10,33,10,False,,,,,,,,30.437,177.802,208.239,-3.394742727279663
+Q34,Quantos reais custa a homologação cadastral?,sem_resposta,vector,20,33,20,False,,,,,,,,30.437,366.629,397.066,-3.394742727279663

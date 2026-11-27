@@ -1,0 +1,103 @@
+{
+  "profiles": {
+    "analista_logistica": {
+      "groups": [
+        "logistica_team"
+      ]
+    },
+    "analista_financeiro": {
+      "groups": [
+        "finance_team"
+      ]
+    },
+    "gestor_corporativo": {
+      "groups": [
+        "management"
+      ]
+    },
+    "visitante": {
+      "groups": []
+    }
+  },
+  "documents": {
+    "ENT-2026": {
+      "classification": "internal",
+      "allowed_groups": [
+        "logistica_team",
+        "management"
+      ]
+    },
+    "ENT-2024": {
+      "classification": "internal",
+      "allowed_groups": [
+        "logistica_team",
+        "management"
+      ]
+    },
+    "PAG-2026": {
+      "classification": "confidential",
+      "allowed_groups": [
+        "finance_team",
+        "management"
+      ]
+    },
+    "PAG-2024": {
+      "classification": "confidential",
+      "allowed_groups": [
+        "finance_team",
+        "management"
+      ]
+    },
+    "EST-2026": {
+      "classification": "internal",
+      "allowed_groups": [
+        "logistica_team",
+        "management"
+      ]
+    },
+    "SEG-2026": {
+      "classification": "restricted",
+      "allowed_groups": [
+        "management"
+      ]
+    },
+    "TRP-2026": {
+      "classification": "internal",
+      "allowed_groups": [
+        "logistica_team",
+        "management"
+      ]
+    },
+    "CON-2026": {
+      "classification": "confidential",
+      "allowed_groups": [
+        "management"
+      ]
+    },
+    "INV-2026": {
+      "classification": "internal",
+      "allowed_groups": [
+        "logistica_team",
+        "management"
+      ]
+    },
+    "ACC-2026": {
+      "classification": "restricted",
+      "allowed_groups": [
+        "management"
+      ]
+    },
+    "FOR-2026": {
+      "classification": "restricted",
+      "allowed_groups": [
+        "management"
+      ]
+    },
+    "AUD-2026": {
+      "classification": "restricted",
+      "allowed_groups": [
+        "management"
+      ]
+    }
+  }
+}

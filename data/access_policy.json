@@ -1,0 +1,74 @@
+{
+  "profiles": {
+    "analista_logistica": {
+      "departments": [
+        "logistica"
+      ]
+    },
+    "analista_financeiro": {
+      "departments": [
+        "financeiro"
+      ]
+    },
+    "gestor_corporativo": {
+      "departments": [
+        "estoque",
+        "financeiro",
+        "governanca",
+        "logistica",
+        "seguranca",
+        "suprimentos"
+      ]
+    }
+  },
+  "query_scope": {
+    "Qual é o prazo de entrega vigente?": {
+      "department": "logistica"
+    },
+    "Qual era o prazo de entrega em 2024?": {
+      "department": "logistica"
+    },
+    "Como o fornecedor deve comunicar um atraso?": {
+      "department": "logistica"
+    },
+    "Qual é o prazo de pagamento vigente após aprovação?": {
+      "department": "financeiro"
+    },
+    "Qual era o prazo de pagamento em 2024?": {
+      "department": "financeiro"
+    },
+    "O que acontece com uma nota incorreta e quando o prazo reinicia?": {
+      "department": "financeiro"
+    },
+    "Com que frequência são contados itens de alto giro?": {
+      "department": "estoque"
+    },
+    "Qual regra deve ser seguida para produtos com validade?": {
+      "department": "estoque"
+    },
+    "Quais duas regras protegem o acesso remoto e as credenciais?": {
+      "department": "seguranca"
+    },
+    "O que deve ser registrado quando muda a rota de transporte?": {
+      "department": "logistica"
+    },
+    "Quando investigar divergências na conciliação?": {
+      "department": "financeiro"
+    },
+    "Como tratar divergências entre duas contagens de inventário?": {
+      "department": "estoque"
+    },
+    "O que é necessário para criar uma conta corporativa?": {
+      "department": "seguranca"
+    },
+    "Quais verificações são exigidas na homologação de fornecedores?": {
+      "department": "suprimentos"
+    },
+    "O que precisa ser preservado no processo de auditoria?": {
+      "department": "governanca"
+    },
+    "O que deve ocorrer com o acesso após um desligamento?": {
+      "department": "seguranca"
+    }
+  }
+}

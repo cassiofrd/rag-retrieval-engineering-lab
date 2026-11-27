@@ -1,0 +1,402 @@
+[
+  {
+    "id": "Q01",
+    "question": "Quanto tempo tenho de esperar pela chegada de um pedido comum?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "ENT-2026",
+        "text": "30 dias corridos"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Qual o limite para receber material de uma compra emergencial?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "URG-2026",
+        "text": "48 horas"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "De que marco começa a contagem para trazer insumos do exterior?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "IMP-2026",
+        "text": "após o embarque internacional"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?",
+    "as_of": 2024,
+    "kind": "historica",
+    "evidence": [
+      {
+        "document_id": "ENT-2024",
+        "text": "45 dias corridos"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "Até quando posso solicitar o retorno de mercadoria recusada?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "DEV-2026",
+        "text": "10 dias úteis"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "ATR-2026",
+        "text": "justificativa por escrito e uma nova previsão"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "Mudar o caminho do caminhão muda a data contratada?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "TRA-2026",
+        "text": "não modifica o prazo contratual de entrega"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "Como proteger produtos que quebram facilmente durante o envio?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "FRA-2026",
+        "text": "embalagem reforçada e etiqueta visível"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "PAG-2026",
+        "text": "15 dias úteis"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?",
+    "as_of": 2024,
+    "kind": "historica",
+    "evidence": [
+      {
+        "document_id": "PAG-2024",
+        "text": "20 dias úteis"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "Qual o intervalo para liquidar antecipações previstas em contrato?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "ANT-2026",
+        "text": "5 dias úteis"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "REE-2026",
+        "text": "7 dias úteis"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "Uma NF recusada pode ser quitada antes de ser aceita novamente?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "NF-2026",
+        "text": "proibido pagar uma nota rejeitada antes de nova aprovação"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "Quem autoriza desembolsos fora da rotina?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "EXT-2026",
+        "text": "diretoria financeira"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "Com que frequência se checam os extratos contra os lançamentos?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "CON-2026",
+        "text": "diariamente"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "Qual a periodicidade da contagem de itens que saem muito e dos outros?",
+    "as_of": 2026,
+    "kind": "multi_evidencia",
+    "evidence": [
+      {
+        "document_id": "EST-2026",
+        "text": "mensalmente"
+      },
+      {
+        "document_id": "EST-2026",
+        "text": "trimestralmente"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "De quanto em quanto tempo acontece o levantamento integral do estoque?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "INV-2026",
+        "text": "uma vez por ano"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "Na expedição de perecíveis, qual produto deve sair antes?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "VAL-2026",
+        "text": "primeiro a vencer, primeiro a sair"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "Para onde vão mercadorias estragadas enquanto aguardam decisão?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "DAN-2026",
+        "text": "área de quarentena"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "Quais dados identificam cada movimentação de mercadoria?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "LOT-2026",
+        "text": "o lote e o responsável"
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "Uma senha sozinha basta para trabalhar nos sistemas de casa?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "MFA-2026",
+        "text": "autenticação multifator"
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "Posso emprestar meu login a um colega?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "SEN-2026",
+        "text": "proibido compartilhar credenciais pessoais"
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "Quanto tempo tenho para avisar sobre suspeita de invasão?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "INC-2026",
+        "text": "uma hora"
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "Depois de quanto tempo sem uso uma conta passa por análise de desativação?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "DES-2026",
+        "text": "90 dias"
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "question": "Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "COT-2026",
+        "text": "três propostas comerciais válidas"
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "question": "O que precisa acontecer antes de contratar um fornecedor novo?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "CAD-2026",
+        "text": "homologação cadastral"
+      }
+    ]
+  },
+  {
+    "id": "Q27",
+    "question": "Quais condições permitem dispensar orçamento em uma aquisição urgente?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "EME-2026",
+        "text": "justificativa escrita e aprovação de alçada"
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "question": "Por quanto tempo ficam arquivados os registros de aceite de compras?",
+    "as_of": 2026,
+    "kind": "parafrase",
+    "evidence": [
+      {
+        "document_id": "RET-2026",
+        "text": "cinco anos"
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "question": "Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?",
+    "as_of": 2026,
+    "kind": "multi_evidencia",
+    "evidence": [
+      {
+        "document_id": "ENT-2026",
+        "text": "30 dias corridos"
+      },
+      {
+        "document_id": "PAG-2026",
+        "text": "15 dias úteis"
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "question": "Como se define a vigência de uma política e quem pode receber documentos confidenciais?",
+    "as_of": 2026,
+    "kind": "multi_evidencia",
+    "evidence": [
+      {
+        "document_id": "VER-2026",
+        "text": "data de entrada em vigor"
+      },
+      {
+        "document_id": "CLA-2026",
+        "text": "grupos expressamente autorizados"
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "question": "Qual o percentual de multa por atraso na entrega?",
+    "as_of": 2026,
+    "kind": "sem_resposta",
+    "evidence": []
+  },
+  {
+    "id": "Q32",
+    "question": "Qual o valor máximo de reembolso de hotel por diária?",
+    "as_of": 2026,
+    "kind": "sem_resposta",
+    "evidence": []
+  },
+  {
+    "id": "Q33",
+    "question": "Qual a marca de aplicativo exigida para autenticação multifator?",
+    "as_of": 2026,
+    "kind": "sem_resposta",
+    "evidence": []
+  },
+  {
+    "id": "Q34",
+    "question": "Quantos reais custa a homologação cadastral?",
+    "as_of": 2026,
+    "kind": "sem_resposta",
+    "evidence": []
+  }
+]

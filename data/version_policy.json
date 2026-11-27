@@ -1,0 +1,12 @@
+{
+  "families": {
+    "ENT": {"current_version": "2026", "department": "logistica"},
+    "PAG": {"current_version": "2026", "department": "financeiro"}
+  },
+  "query_rules": {
+    "Qual é o prazo de entrega vigente?": {"family": "ENT", "version": "current"},
+    "Qual era o prazo de entrega em 2024?": {"family": "ENT", "version": "2024"},
+    "Qual é o prazo de pagamento vigente após aprovação?": {"family": "PAG", "version": "current"},
+    "Qual era o prazo de pagamento em 2024?": {"family": "PAG", "version": "2024"}
+  }
+}

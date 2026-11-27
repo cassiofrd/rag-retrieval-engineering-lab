@@ -1,0 +1,49 @@
+﻿strategy,question,evidence_count,Hit@1,Hit@3,AllEvidence@3,EvidenceCoverage@3,RR,Tokens@3
+paragraphs,Qual é o prazo de entrega vigente?,1,0.0,1.0,1.0,1.0,0.5,207
+paragraphs,Qual era o prazo de entrega em 2024?,1,1.0,1.0,1.0,1.0,1.0,180
+paragraphs,Como o fornecedor deve comunicar um atraso?,1,1.0,1.0,1.0,1.0,1.0,181
+paragraphs,Qual é o prazo de pagamento vigente após aprovação?,1,1.0,1.0,1.0,1.0,1.0,169
+paragraphs,Qual era o prazo de pagamento em 2024?,1,1.0,1.0,1.0,1.0,1.0,169
+paragraphs,O que acontece com uma nota incorreta e quando o prazo reinicia?,2,1.0,1.0,1.0,1.0,1.0,207
+paragraphs,Com que frequência são contados itens de alto giro?,1,1.0,1.0,1.0,1.0,1.0,207
+paragraphs,Qual regra deve ser seguida para produtos com validade?,1,1.0,1.0,1.0,1.0,1.0,169
+paragraphs,Quais duas regras protegem o acesso remoto e as credenciais?,2,1.0,1.0,1.0,1.0,1.0,168
+paragraphs,O que deve ser registrado quando muda a rota de transporte?,1,1.0,1.0,1.0,1.0,1.0,202
+paragraphs,Quando investigar divergências na conciliação?,1,1.0,1.0,1.0,1.0,1.0,162
+paragraphs,Como tratar divergências entre duas contagens de inventário?,1,1.0,1.0,1.0,1.0,1.0,162
+paragraphs,O que é necessário para criar uma conta corporativa?,1,1.0,1.0,1.0,1.0,1.0,168
+paragraphs,Quais verificações são exigidas na homologação de fornecedores?,2,1.0,1.0,1.0,1.0,1.0,155
+paragraphs,O que precisa ser preservado no processo de auditoria?,1,1.0,1.0,1.0,1.0,1.0,152
+paragraphs,O que deve ocorrer com o acesso após um desligamento?,1,1.0,1.0,1.0,1.0,1.0,168
+sentences,Qual é o prazo de entrega vigente?,1,0.0,1.0,1.0,1.0,0.5,57
+sentences,Qual era o prazo de entrega em 2024?,1,1.0,1.0,1.0,1.0,1.0,57
+sentences,Como o fornecedor deve comunicar um atraso?,1,0.0,1.0,1.0,1.0,0.3333333333333333,55
+sentences,Qual é o prazo de pagamento vigente após aprovação?,1,0.0,1.0,1.0,1.0,0.5,38
+sentences,Qual era o prazo de pagamento em 2024?,1,1.0,1.0,1.0,1.0,1.0,57
+sentences,O que acontece com uma nota incorreta e quando o prazo reinicia?,2,1.0,1.0,1.0,1.0,1.0,54
+sentences,Com que frequência são contados itens de alto giro?,1,1.0,1.0,1.0,1.0,1.0,53
+sentences,Qual regra deve ser seguida para produtos com validade?,1,1.0,1.0,1.0,1.0,1.0,45
+sentences,Quais duas regras protegem o acesso remoto e as credenciais?,2,1.0,1.0,1.0,1.0,1.0,47
+sentences,O que deve ser registrado quando muda a rota de transporte?,1,0.0,1.0,1.0,1.0,0.5,38
+sentences,Quando investigar divergências na conciliação?,1,0.0,1.0,1.0,1.0,0.5,45
+sentences,Como tratar divergências entre duas contagens de inventário?,1,1.0,1.0,1.0,1.0,1.0,46
+sentences,O que é necessário para criar uma conta corporativa?,1,1.0,1.0,1.0,1.0,1.0,37
+sentences,Quais verificações são exigidas na homologação de fornecedores?,2,1.0,1.0,1.0,1.0,1.0,39
+sentences,O que precisa ser preservado no processo de auditoria?,1,1.0,1.0,1.0,1.0,1.0,43
+sentences,O que deve ocorrer com o acesso após um desligamento?,1,1.0,1.0,1.0,1.0,1.0,51
+recursive,Qual é o prazo de entrega vigente?,1,0.0,1.0,1.0,1.0,0.5,143
+recursive,Qual era o prazo de entrega em 2024?,1,1.0,1.0,1.0,1.0,1.0,148
+recursive,Como o fornecedor deve comunicar um atraso?,1,1.0,1.0,1.0,1.0,1.0,127
+recursive,Qual é o prazo de pagamento vigente após aprovação?,1,1.0,1.0,1.0,1.0,1.0,136
+recursive,Qual era o prazo de pagamento em 2024?,1,1.0,1.0,1.0,1.0,1.0,137
+recursive,O que acontece com uma nota incorreta e quando o prazo reinicia?,2,1.0,1.0,1.0,1.0,1.0,132
+recursive,Com que frequência são contados itens de alto giro?,1,1.0,1.0,1.0,1.0,1.0,154
+recursive,Qual regra deve ser seguida para produtos com validade?,1,1.0,1.0,1.0,1.0,1.0,142
+recursive,Quais duas regras protegem o acesso remoto e as credenciais?,2,1.0,1.0,1.0,1.0,1.0,120
+recursive,O que deve ser registrado quando muda a rota de transporte?,1,1.0,1.0,1.0,1.0,1.0,84
+recursive,Quando investigar divergências na conciliação?,1,1.0,1.0,1.0,1.0,1.0,146
+recursive,Como tratar divergências entre duas contagens de inventário?,1,1.0,1.0,1.0,1.0,1.0,146
+recursive,O que é necessário para criar uma conta corporativa?,1,1.0,1.0,1.0,1.0,1.0,138
+recursive,Quais verificações são exigidas na homologação de fornecedores?,2,1.0,1.0,1.0,1.0,1.0,136
+recursive,O que precisa ser preservado no processo de auditoria?,1,1.0,1.0,1.0,1.0,1.0,136
+recursive,O que deve ocorrer com o acesso após um desligamento?,1,1.0,1.0,1.0,1.0,1.0,133

@@ -1,0 +1,86 @@
+[
+  {
+    "document_id": "ENT-2026",
+    "department": "logistica",
+    "version": "2026",
+    "category": "entregas",
+    "text": "O fornecedor deve entregar os materiais em até 30 dias corridos após a confirmação do pedido. Em caso de atraso, deve comunicar a ocorrência por escrito e informar uma nova previsão. A equipe de logística registra a data prevista no sistema. Materiais frágeis exigem embalagem reforçada e etiqueta visível. O recebimento é confirmado após conferência física e registro de avarias."
+  },
+  {
+    "document_id": "ENT-2024",
+    "department": "logistica",
+    "version": "2024",
+    "category": "entregas",
+    "text": "Na política de entregas de 2024, o prazo de entrega era de 45 dias corridos após a confirmação do pedido. A comunicação de atraso era feita por e-mail ao responsável operacional. A versão histórica não deve ser aplicada a novos pedidos."
+  },
+  {
+    "document_id": "PAG-2026",
+    "department": "financeiro",
+    "version": "2026",
+    "category": "pagamentos",
+    "text": "A aprovação de uma nota fiscal antecede o pagamento. Após a aprovação, o pagamento ocorre em até 15 dias úteis. Caso a nota esteja incorreta, ela é devolvida ao fornecedor para correção. O prazo de pagamento é contado novamente após a aprovação da nota corrigida. Pagamentos extraordinários exigem autorização de alçada."
+  },
+  {
+    "document_id": "PAG-2024",
+    "department": "financeiro",
+    "version": "2024",
+    "category": "pagamentos",
+    "text": "Na política financeira de 2024, os pagamentos aprovados eram realizados em até 20 dias úteis. Notas fiscais incorretas eram devolvidas ao fornecedor. A regra foi substituída na versão de 2026."
+  },
+  {
+    "document_id": "EST-2026",
+    "department": "estoque",
+    "version": "2026",
+    "category": "estoque",
+    "text": "A contagem cíclica é realizada mensalmente para itens de alto giro e trimestralmente para os demais itens. Produtos com validade seguem a regra primeiro a vencer, primeiro a sair. Materiais danificados são separados para avaliação. Todas as movimentações devem registrar o lote e o responsável."
+  },
+  {
+    "document_id": "SEG-2026",
+    "department": "seguranca",
+    "version": "2026",
+    "category": "seguranca",
+    "text": "É obrigatório usar autenticação multifator para acesso remoto aos sistemas corporativos. O compartilhamento de credenciais é proibido. Contas sem utilização devem ser desabilitadas após revisão periódica. Documentos confidenciais não podem ser enviados a serviços externos não autorizados."
+  },
+  {
+    "document_id": "TRP-2026",
+    "department": "logistica",
+    "version": "2026",
+    "category": "transporte",
+    "text": "O transporte deve registrar transportadora, placa e rota prevista. Mudanças de rota precisam ser registradas no sistema antes da entrega. A confirmação de chegada é enviada ao responsável pela operação. O registro da rota não altera o prazo contratual de entrega dos materiais."
+  },
+  {
+    "document_id": "CON-2026",
+    "department": "financeiro",
+    "version": "2026",
+    "category": "conciliacao",
+    "text": "A conciliação bancária compara diariamente os lançamentos e os extratos. Divergências devem ser investigadas antes do fechamento contábil. O responsável registra evidências das verificações. A liberação de pagamentos extraordinários exige validação da área financeira."
+  },
+  {
+    "document_id": "INV-2026",
+    "department": "estoque",
+    "version": "2026",
+    "category": "inventario",
+    "text": "O inventário anual exige contagem física por duas equipes independentes. Divergências entre contagens exigem reconciliação documentada. Itens de alto giro também participam da contagem cíclica mensal. O inventário anual não substitui a contagem cíclica."
+  },
+  {
+    "document_id": "ACC-2026",
+    "department": "seguranca",
+    "version": "2026",
+    "category": "acessos",
+    "text": "A criação de contas requer aprovação do gestor. A revogação de acesso deve ocorrer após o desligamento do colaborador. A recuperação de conta exige verificação de identidade. A revisão de acessos é realizada periodicamente."
+  },
+  {
+    "document_id": "FOR-2026",
+    "department": "suprimentos",
+    "version": "2026",
+    "category": "fornecedores",
+    "text": "A homologação de fornecedores exige análise cadastral e verificação documental. O contrato deve indicar responsáveis pela entrega e penalidades aplicáveis. A homologação não altera o prazo definido na política de entregas."
+  },
+  {
+    "document_id": "AUD-2026",
+    "department": "governanca",
+    "version": "2026",
+    "category": "auditoria",
+    "text": "O relatório de auditoria exige evidências de aprovação e rastreabilidade documental. Registros devem ser preservados para verificação posterior. O relatório não define prazos de pagamento nem estabelece políticas de compartilhamento de senhas."
+  }
+]

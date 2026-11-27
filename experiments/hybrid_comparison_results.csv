@@ -1,0 +1,49 @@
+﻿method,question,Hit@1,Hit@3,AllEvidence@3,EvidenceCoverage@3,MRR,Tokens@3
+vector,Qual é o prazo de entrega vigente?,0.0,1.0,1.0,1.0,0.5,143
+bm25,Qual é o prazo de entrega vigente?,0.0,0.0,0.0,0.0,0.08333333333333333,122
+hybrid_rrf,Qual é o prazo de entrega vigente?,0.0,0.0,0.0,0.0,0.16666666666666666,116
+vector,Qual era o prazo de entrega em 2024?,1.0,1.0,1.0,1.0,1.0,148
+bm25,Qual era o prazo de entrega em 2024?,1.0,1.0,1.0,1.0,1.0,121
+hybrid_rrf,Qual era o prazo de entrega em 2024?,1.0,1.0,1.0,1.0,1.0,148
+vector,Como o fornecedor deve comunicar um atraso?,1.0,1.0,1.0,1.0,1.0,127
+bm25,Como o fornecedor deve comunicar um atraso?,1.0,1.0,1.0,1.0,1.0,147
+hybrid_rrf,Como o fornecedor deve comunicar um atraso?,1.0,1.0,1.0,1.0,1.0,149
+vector,Qual é o prazo de pagamento vigente após aprovação?,1.0,1.0,1.0,1.0,1.0,136
+bm25,Qual é o prazo de pagamento vigente após aprovação?,0.0,1.0,1.0,1.0,0.5,129
+hybrid_rrf,Qual é o prazo de pagamento vigente após aprovação?,1.0,1.0,1.0,1.0,1.0,136
+vector,Qual era o prazo de pagamento em 2024?,1.0,1.0,1.0,1.0,1.0,137
+bm25,Qual era o prazo de pagamento em 2024?,0.0,0.0,0.0,0.0,0.25,136
+hybrid_rrf,Qual era o prazo de pagamento em 2024?,0.0,1.0,1.0,1.0,0.5,141
+vector,O que acontece com uma nota incorreta e quando o prazo reinicia?,1.0,1.0,1.0,1.0,1.0,132
+bm25,O que acontece com uma nota incorreta e quando o prazo reinicia?,1.0,1.0,1.0,1.0,1.0,105
+hybrid_rrf,O que acontece com uma nota incorreta e quando o prazo reinicia?,1.0,1.0,1.0,1.0,1.0,105
+vector,Com que frequência são contados itens de alto giro?,1.0,1.0,1.0,1.0,1.0,154
+bm25,Com que frequência são contados itens de alto giro?,1.0,1.0,1.0,1.0,1.0,134
+hybrid_rrf,Com que frequência são contados itens de alto giro?,1.0,1.0,1.0,1.0,1.0,134
+vector,Qual regra deve ser seguida para produtos com validade?,1.0,1.0,1.0,1.0,1.0,142
+bm25,Qual regra deve ser seguida para produtos com validade?,1.0,1.0,1.0,1.0,1.0,136
+hybrid_rrf,Qual regra deve ser seguida para produtos com validade?,1.0,1.0,1.0,1.0,1.0,142
+vector,Quais duas regras protegem o acesso remoto e as credenciais?,1.0,1.0,1.0,1.0,1.0,120
+bm25,Quais duas regras protegem o acesso remoto e as credenciais?,1.0,1.0,1.0,1.0,1.0,125
+hybrid_rrf,Quais duas regras protegem o acesso remoto e as credenciais?,1.0,1.0,1.0,1.0,1.0,136
+vector,O que deve ser registrado quando muda a rota de transporte?,1.0,1.0,1.0,1.0,1.0,84
+bm25,O que deve ser registrado quando muda a rota de transporte?,1.0,1.0,1.0,1.0,1.0,116
+hybrid_rrf,O que deve ser registrado quando muda a rota de transporte?,1.0,1.0,1.0,1.0,1.0,112
+vector,Quando investigar divergências na conciliação?,1.0,1.0,1.0,1.0,1.0,146
+bm25,Quando investigar divergências na conciliação?,1.0,1.0,1.0,1.0,1.0,145
+hybrid_rrf,Quando investigar divergências na conciliação?,1.0,1.0,1.0,1.0,1.0,146
+vector,Como tratar divergências entre duas contagens de inventário?,1.0,1.0,1.0,1.0,1.0,146
+bm25,Como tratar divergências entre duas contagens de inventário?,1.0,1.0,1.0,1.0,1.0,148
+hybrid_rrf,Como tratar divergências entre duas contagens de inventário?,1.0,1.0,1.0,1.0,1.0,148
+vector,O que é necessário para criar uma conta corporativa?,1.0,1.0,1.0,1.0,1.0,138
+bm25,O que é necessário para criar uma conta corporativa?,0.0,1.0,1.0,1.0,0.5,140
+hybrid_rrf,O que é necessário para criar uma conta corporativa?,1.0,1.0,1.0,1.0,1.0,141
+vector,Quais verificações são exigidas na homologação de fornecedores?,1.0,1.0,1.0,1.0,1.0,136
+bm25,Quais verificações são exigidas na homologação de fornecedores?,1.0,1.0,1.0,1.0,1.0,114
+hybrid_rrf,Quais verificações são exigidas na homologação de fornecedores?,1.0,1.0,1.0,1.0,1.0,117
+vector,O que precisa ser preservado no processo de auditoria?,1.0,1.0,1.0,1.0,1.0,136
+bm25,O que precisa ser preservado no processo de auditoria?,1.0,1.0,1.0,1.0,1.0,126
+hybrid_rrf,O que precisa ser preservado no processo de auditoria?,1.0,1.0,1.0,1.0,1.0,138
+vector,O que deve ocorrer com o acesso após um desligamento?,1.0,1.0,1.0,1.0,1.0,133
+bm25,O que deve ocorrer com o acesso após um desligamento?,1.0,1.0,1.0,1.0,1.0,136
+hybrid_rrf,O que deve ocorrer com o acesso após um desligamento?,1.0,1.0,1.0,1.0,1.0,130

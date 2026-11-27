@@ -1,0 +1,47 @@
+﻿question_id,variant_number,method,text
+Q01,1,original,Quanto tempo tenho de esperar pela chegada de um pedido comum?
+Q01,2,glossary_rewrite,Quanto tempo tenho de esperar pela entrega de materiais padrão de materiais?
+Q02,1,original,Qual o limite para receber material de uma compra emergencial?
+Q02,2,glossary_rewrite,Qual o limite para receber material de uma pedido emergencial?
+Q03,1,original,De que marco começa a contagem para trazer insumos do exterior?
+Q03,2,glossary_rewrite,De que marco começa a contagem para trazer materiais importados?
+Q04,1,original,"Em 2024, quanto tempo o fornecedor tinha para entregar um pedido comum?"
+Q04,2,glossary_rewrite,"Em 2024, quanto tempo o empresa fornecedora tinha para entregar um pedido padrão de materiais?"
+Q05,1,original,Até quando posso solicitar o retorno de mercadoria recusada?
+Q05,2,glossary_rewrite,Até quando posso solicitar o retorno de materiais rejeitados?
+Q06,1,original,O que o fornecedor precisa fazer quando não consegue cumprir a data prometida?
+Q06,2,glossary_rewrite,O que o empresa fornecedora precisa fazer quando não consegue cumprir a data prometida?
+Q07,1,original,Mudar o caminho do caminhão muda a data contratada?
+Q08,1,original,Como proteger produtos que quebram facilmente durante o envio?
+Q09,1,original,Quantos dias úteis decorrem entre o aceite de uma NF normal e sua quitação?
+Q10,1,original,"Em 2024, qual era o intervalo para quitar uma nota fiscal aprovada?"
+Q10,2,glossary_rewrite,"Em 2024, qual era o intervalo para quitar uma documento fiscal aprovada?"
+Q11,1,original,Qual o intervalo para liquidar antecipações previstas em contrato?
+Q12,1,original,Quando recebo de volta o dinheiro que gastei numa viagem a trabalho?
+Q13,1,original,Uma NF recusada pode ser quitada antes de ser aceita novamente?
+Q14,1,original,Quem autoriza desembolsos fora da rotina?
+Q15,1,original,Com que frequência se checam os extratos contra os lançamentos?
+Q16,1,original,Qual a periodicidade da contagem de itens que saem muito e dos outros?
+Q17,1,original,De quanto em quanto tempo acontece o levantamento integral do estoque?
+Q17,2,glossary_rewrite,De quanto em quanto tempo acontece o levantamento integral do almoxarifado?
+Q18,1,original,"Na expedição de perecíveis, qual produto deve sair antes?"
+Q19,1,original,Para onde vão mercadorias estragadas enquanto aguardam decisão?
+Q20,1,original,Quais dados identificam cada movimentação de mercadoria?
+Q21,1,original,Uma senha sozinha basta para trabalhar nos sistemas de casa?
+Q22,1,original,Posso emprestar meu login a um colega?
+Q22,2,glossary_rewrite,Posso emprestar meu autenticação a um colega?
+Q23,1,original,Quanto tempo tenho para avisar sobre suspeita de invasão?
+Q24,1,original,Depois de quanto tempo sem uso uma conta passa por análise de desativação?
+Q25,1,original,Quantos orçamentos válidos uma aquisição de R$ 40 mil normalmente requer?
+Q26,1,original,O que precisa acontecer antes de contratar um fornecedor novo?
+Q26,2,glossary_rewrite,O que precisa acontecer antes de contratar um empresa fornecedora novo?
+Q27,1,original,Quais condições permitem dispensar orçamento em uma aquisição urgente?
+Q28,1,original,Por quanto tempo ficam arquivados os registros de aceite de compras?
+Q29,1,original,Qual o prazo normal de recebimento de material e o prazo de quitação da nota aprovada?
+Q30,1,original,Como se define a vigência de uma política e quem pode receber documentos confidenciais?
+Q31,1,original,Qual o percentual de multa por atraso na entrega?
+Q32,1,original,Qual o valor máximo de reembolso de hotel por diária?
+Q32,2,glossary_rewrite,Qual o valor máximo de ressarcimento de hotel por diária?
+Q33,1,original,Qual a marca de aplicativo exigida para autenticação multifator?
+Q34,1,original,Quantos reais custa a homologação cadastral?
+Q34,2,glossary_rewrite,Quantos reais custa a validação cadastral cadastral?

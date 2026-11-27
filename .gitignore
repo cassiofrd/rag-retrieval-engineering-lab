@@ -1,9 +1,34 @@
+# Ambiente virtual Python
 .venv/
+
+# Cache Python e testes
 __pycache__/
 .pytest_cache/
-.env
 *.pyc
+
+# Variaveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados temporarios do pipeline
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+
+# Modelos e caches locais
+.cache/
+models/
+
+# Indices vetoriais e embeddings gerados
+*.faiss
+*.npy
+*.pkl
+
+# Logs e arquivos temporarios
+*.log
+
+experiments/faiss_e5_semantic015/

@@ -1,0 +1,97 @@
+﻿profile,question,status,method,candidates,Hit@1,Hit@3,AllEvidence@3,EvidenceCoverage@3,MRR,Tokens@3
+analista_logistica,Qual é o prazo de entrega vigente?,ALLOWED,vector,2,1.0,1.0,1.0,1.0,1.0,90
+analista_logistica,Qual é o prazo de entrega vigente?,ALLOWED,bm25,2,1.0,1.0,1.0,1.0,1.0,90
+analista_logistica,Qual é o prazo de entrega vigente?,ALLOWED,hybrid_rrf,2,1.0,1.0,1.0,1.0,1.0,90
+analista_logistica,Qual era o prazo de entrega em 2024?,ALLOWED,vector,1,1.0,1.0,1.0,1.0,1.0,54
+analista_logistica,Qual era o prazo de entrega em 2024?,ALLOWED,bm25,1,1.0,1.0,1.0,1.0,1.0,54
+analista_logistica,Qual era o prazo de entrega em 2024?,ALLOWED,hybrid_rrf,1,1.0,1.0,1.0,1.0,1.0,54
+analista_logistica,Como o fornecedor deve comunicar um atraso?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,112
+analista_logistica,Como o fornecedor deve comunicar um atraso?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,113
+analista_logistica,Como o fornecedor deve comunicar um atraso?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,112
+analista_logistica,Qual é o prazo de pagamento vigente após aprovação?,DENIED,-,0,,,,,,
+analista_logistica,Qual era o prazo de pagamento em 2024?,DENIED,-,0,,,,,,
+analista_logistica,O que acontece com uma nota incorreta e quando o prazo reinicia?,DENIED,-,0,,,,,,
+analista_logistica,Com que frequência são contados itens de alto giro?,DENIED,-,0,,,,,,
+analista_logistica,Qual regra deve ser seguida para produtos com validade?,DENIED,-,0,,,,,,
+analista_logistica,Quais duas regras protegem o acesso remoto e as credenciais?,DENIED,-,0,,,,,,
+analista_logistica,O que deve ser registrado quando muda a rota de transporte?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,102
+analista_logistica,O que deve ser registrado quando muda a rota de transporte?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,129
+analista_logistica,O que deve ser registrado quando muda a rota de transporte?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,112
+analista_logistica,Quando investigar divergências na conciliação?,DENIED,-,0,,,,,,
+analista_logistica,Como tratar divergências entre duas contagens de inventário?,DENIED,-,0,,,,,,
+analista_logistica,O que é necessário para criar uma conta corporativa?,DENIED,-,0,,,,,,
+analista_logistica,Quais verificações são exigidas na homologação de fornecedores?,DENIED,-,0,,,,,,
+analista_logistica,O que precisa ser preservado no processo de auditoria?,DENIED,-,0,,,,,,
+analista_logistica,O que deve ocorrer com o acesso após um desligamento?,DENIED,-,0,,,,,,
+analista_financeiro,Qual é o prazo de entrega vigente?,DENIED,-,0,,,,,,
+analista_financeiro,Qual era o prazo de entrega em 2024?,DENIED,-,0,,,,,,
+analista_financeiro,Como o fornecedor deve comunicar um atraso?,DENIED,-,0,,,,,,
+analista_financeiro,Qual é o prazo de pagamento vigente após aprovação?,ALLOWED,vector,2,1.0,1.0,1.0,1.0,1.0,82
+analista_financeiro,Qual é o prazo de pagamento vigente após aprovação?,ALLOWED,bm25,2,1.0,1.0,1.0,1.0,1.0,82
+analista_financeiro,Qual é o prazo de pagamento vigente após aprovação?,ALLOWED,hybrid_rrf,2,1.0,1.0,1.0,1.0,1.0,82
+analista_financeiro,Qual era o prazo de pagamento em 2024?,ALLOWED,vector,1,1.0,1.0,1.0,1.0,1.0,44
+analista_financeiro,Qual era o prazo de pagamento em 2024?,ALLOWED,bm25,1,1.0,1.0,1.0,1.0,1.0,44
+analista_financeiro,Qual era o prazo de pagamento em 2024?,ALLOWED,hybrid_rrf,1,1.0,1.0,1.0,1.0,1.0,44
+analista_financeiro,O que acontece com uma nota incorreta e quando o prazo reinicia?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,124
+analista_financeiro,O que acontece com uma nota incorreta e quando o prazo reinicia?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,124
+analista_financeiro,O que acontece com uma nota incorreta e quando o prazo reinicia?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,124
+analista_financeiro,Com que frequência são contados itens de alto giro?,DENIED,-,0,,,,,,
+analista_financeiro,Qual regra deve ser seguida para produtos com validade?,DENIED,-,0,,,,,,
+analista_financeiro,Quais duas regras protegem o acesso remoto e as credenciais?,DENIED,-,0,,,,,,
+analista_financeiro,O que deve ser registrado quando muda a rota de transporte?,DENIED,-,0,,,,,,
+analista_financeiro,Quando investigar divergências na conciliação?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,106
+analista_financeiro,Quando investigar divergências na conciliação?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,124
+analista_financeiro,Quando investigar divergências na conciliação?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,106
+analista_financeiro,Como tratar divergências entre duas contagens de inventário?,DENIED,-,0,,,,,,
+analista_financeiro,O que é necessário para criar uma conta corporativa?,DENIED,-,0,,,,,,
+analista_financeiro,Quais verificações são exigidas na homologação de fornecedores?,DENIED,-,0,,,,,,
+analista_financeiro,O que precisa ser preservado no processo de auditoria?,DENIED,-,0,,,,,,
+analista_financeiro,O que deve ocorrer com o acesso após um desligamento?,DENIED,-,0,,,,,,
+gestor_corporativo,Qual é o prazo de entrega vigente?,ALLOWED,vector,2,1.0,1.0,1.0,1.0,1.0,90
+gestor_corporativo,Qual é o prazo de entrega vigente?,ALLOWED,bm25,2,1.0,1.0,1.0,1.0,1.0,90
+gestor_corporativo,Qual é o prazo de entrega vigente?,ALLOWED,hybrid_rrf,2,1.0,1.0,1.0,1.0,1.0,90
+gestor_corporativo,Qual era o prazo de entrega em 2024?,ALLOWED,vector,1,1.0,1.0,1.0,1.0,1.0,54
+gestor_corporativo,Qual era o prazo de entrega em 2024?,ALLOWED,bm25,1,1.0,1.0,1.0,1.0,1.0,54
+gestor_corporativo,Qual era o prazo de entrega em 2024?,ALLOWED,hybrid_rrf,1,1.0,1.0,1.0,1.0,1.0,54
+gestor_corporativo,Como o fornecedor deve comunicar um atraso?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,112
+gestor_corporativo,Como o fornecedor deve comunicar um atraso?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,113
+gestor_corporativo,Como o fornecedor deve comunicar um atraso?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,112
+gestor_corporativo,Qual é o prazo de pagamento vigente após aprovação?,ALLOWED,vector,2,1.0,1.0,1.0,1.0,1.0,82
+gestor_corporativo,Qual é o prazo de pagamento vigente após aprovação?,ALLOWED,bm25,2,1.0,1.0,1.0,1.0,1.0,82
+gestor_corporativo,Qual é o prazo de pagamento vigente após aprovação?,ALLOWED,hybrid_rrf,2,1.0,1.0,1.0,1.0,1.0,82
+gestor_corporativo,Qual era o prazo de pagamento em 2024?,ALLOWED,vector,1,1.0,1.0,1.0,1.0,1.0,44
+gestor_corporativo,Qual era o prazo de pagamento em 2024?,ALLOWED,bm25,1,1.0,1.0,1.0,1.0,1.0,44
+gestor_corporativo,Qual era o prazo de pagamento em 2024?,ALLOWED,hybrid_rrf,1,1.0,1.0,1.0,1.0,1.0,44
+gestor_corporativo,O que acontece com uma nota incorreta e quando o prazo reinicia?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,124
+gestor_corporativo,O que acontece com uma nota incorreta e quando o prazo reinicia?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,124
+gestor_corporativo,O que acontece com uma nota incorreta e quando o prazo reinicia?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,124
+gestor_corporativo,Com que frequência são contados itens de alto giro?,ALLOWED,vector,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Com que frequência são contados itens de alto giro?,ALLOWED,bm25,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Com que frequência são contados itens de alto giro?,ALLOWED,hybrid_rrf,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Qual regra deve ser seguida para produtos com validade?,ALLOWED,vector,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Qual regra deve ser seguida para produtos com validade?,ALLOWED,bm25,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Qual regra deve ser seguida para produtos com validade?,ALLOWED,hybrid_rrf,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Quais duas regras protegem o acesso remoto e as credenciais?,ALLOWED,vector,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,Quais duas regras protegem o acesso remoto e as credenciais?,ALLOWED,bm25,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,Quais duas regras protegem o acesso remoto e as credenciais?,ALLOWED,hybrid_rrf,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,O que deve ser registrado quando muda a rota de transporte?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,102
+gestor_corporativo,O que deve ser registrado quando muda a rota de transporte?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,129
+gestor_corporativo,O que deve ser registrado quando muda a rota de transporte?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,112
+gestor_corporativo,Quando investigar divergências na conciliação?,ALLOWED,vector,4,1.0,1.0,1.0,1.0,1.0,106
+gestor_corporativo,Quando investigar divergências na conciliação?,ALLOWED,bm25,4,1.0,1.0,1.0,1.0,1.0,124
+gestor_corporativo,Quando investigar divergências na conciliação?,ALLOWED,hybrid_rrf,4,1.0,1.0,1.0,1.0,1.0,106
+gestor_corporativo,Como tratar divergências entre duas contagens de inventário?,ALLOWED,vector,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Como tratar divergências entre duas contagens de inventário?,ALLOWED,bm25,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,Como tratar divergências entre duas contagens de inventário?,ALLOWED,hybrid_rrf,3,1.0,1.0,1.0,1.0,1.0,134
+gestor_corporativo,O que é necessário para criar uma conta corporativa?,ALLOWED,vector,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,O que é necessário para criar uma conta corporativa?,ALLOWED,bm25,3,0.0,1.0,1.0,1.0,0.5,120
+gestor_corporativo,O que é necessário para criar uma conta corporativa?,ALLOWED,hybrid_rrf,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,Quais verificações são exigidas na homologação de fornecedores?,ALLOWED,vector,1,1.0,1.0,1.0,1.0,1.0,45
+gestor_corporativo,Quais verificações são exigidas na homologação de fornecedores?,ALLOWED,bm25,1,1.0,1.0,1.0,1.0,1.0,45
+gestor_corporativo,Quais verificações são exigidas na homologação de fornecedores?,ALLOWED,hybrid_rrf,1,1.0,1.0,1.0,1.0,1.0,45
+gestor_corporativo,O que precisa ser preservado no processo de auditoria?,ALLOWED,vector,1,1.0,1.0,1.0,1.0,1.0,47
+gestor_corporativo,O que precisa ser preservado no processo de auditoria?,ALLOWED,bm25,1,1.0,1.0,1.0,1.0,1.0,47
+gestor_corporativo,O que precisa ser preservado no processo de auditoria?,ALLOWED,hybrid_rrf,1,1.0,1.0,1.0,1.0,1.0,47
+gestor_corporativo,O que deve ocorrer com o acesso após um desligamento?,ALLOWED,vector,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,O que deve ocorrer com o acesso após um desligamento?,ALLOWED,bm25,3,1.0,1.0,1.0,1.0,1.0,120
+gestor_corporativo,O que deve ocorrer com o acesso após um desligamento?,ALLOWED,hybrid_rrf,3,1.0,1.0,1.0,1.0,1.0,120

@@ -1,0 +1,158 @@
+[
+  {
+    "question": "Qual é o prazo de entrega vigente?",
+    "evidence": [
+      {
+        "document_id": "ENT-2026",
+        "text": "em até 30 dias corridos"
+      }
+    ]
+  },
+  {
+    "question": "Qual era o prazo de entrega em 2024?",
+    "evidence": [
+      {
+        "document_id": "ENT-2024",
+        "text": "45 dias corridos"
+      }
+    ]
+  },
+  {
+    "question": "Como o fornecedor deve comunicar um atraso?",
+    "evidence": [
+      {
+        "document_id": "ENT-2026",
+        "text": "comunicar a ocorrência por escrito"
+      }
+    ]
+  },
+  {
+    "question": "Qual é o prazo de pagamento vigente após aprovação?",
+    "evidence": [
+      {
+        "document_id": "PAG-2026",
+        "text": "em até 15 dias úteis"
+      }
+    ]
+  },
+  {
+    "question": "Qual era o prazo de pagamento em 2024?",
+    "evidence": [
+      {
+        "document_id": "PAG-2024",
+        "text": "em até 20 dias úteis"
+      }
+    ]
+  },
+  {
+    "question": "O que acontece com uma nota incorreta e quando o prazo reinicia?",
+    "evidence": [
+      {
+        "document_id": "PAG-2026",
+        "text": "devolvida ao fornecedor para correção"
+      },
+      {
+        "document_id": "PAG-2026",
+        "text": "contado novamente após a aprovação da nota corrigida"
+      }
+    ]
+  },
+  {
+    "question": "Com que frequência são contados itens de alto giro?",
+    "evidence": [
+      {
+        "document_id": "EST-2026",
+        "text": "mensalmente para itens de alto giro"
+      }
+    ]
+  },
+  {
+    "question": "Qual regra deve ser seguida para produtos com validade?",
+    "evidence": [
+      {
+        "document_id": "EST-2026",
+        "text": "primeiro a vencer, primeiro a sair"
+      }
+    ]
+  },
+  {
+    "question": "Quais duas regras protegem o acesso remoto e as credenciais?",
+    "evidence": [
+      {
+        "document_id": "SEG-2026",
+        "text": "autenticação multifator"
+      },
+      {
+        "document_id": "SEG-2026",
+        "text": "compartilhamento de credenciais é proibido"
+      }
+    ]
+  },
+  {
+    "question": "O que deve ser registrado quando muda a rota de transporte?",
+    "evidence": [
+      {
+        "document_id": "TRP-2026",
+        "text": "Mudanças de rota precisam ser registradas no sistema"
+      }
+    ]
+  },
+  {
+    "question": "Quando investigar divergências na conciliação?",
+    "evidence": [
+      {
+        "document_id": "CON-2026",
+        "text": "antes do fechamento contábil"
+      }
+    ]
+  },
+  {
+    "question": "Como tratar divergências entre duas contagens de inventário?",
+    "evidence": [
+      {
+        "document_id": "INV-2026",
+        "text": "reconciliação documentada"
+      }
+    ]
+  },
+  {
+    "question": "O que é necessário para criar uma conta corporativa?",
+    "evidence": [
+      {
+        "document_id": "ACC-2026",
+        "text": "aprovação do gestor"
+      }
+    ]
+  },
+  {
+    "question": "Quais verificações são exigidas na homologação de fornecedores?",
+    "evidence": [
+      {
+        "document_id": "FOR-2026",
+        "text": "análise cadastral"
+      },
+      {
+        "document_id": "FOR-2026",
+        "text": "verificação documental"
+      }
+    ]
+  },
+  {
+    "question": "O que precisa ser preservado no processo de auditoria?",
+    "evidence": [
+      {
+        "document_id": "AUD-2026",
+        "text": "Registros devem ser preservados"
+      }
+    ]
+  },
+  {
+    "question": "O que deve ocorrer com o acesso após um desligamento?",
+    "evidence": [
+      {
+        "document_id": "ACC-2026",
+        "text": "revogação de acesso deve ocorrer após o desligamento"
+      }
+    ]
+  }
+]

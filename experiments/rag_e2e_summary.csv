@@ -1,0 +1,4 @@
+﻿policy,n,n_answerable,n_unanswerable,retrieval_all_evidence_rate,answerable_accept_rate,unanswerable_abstain_rate,accepted_fact_proxy_rate,accepted_valid_citation_rate,avg_total_stages_ms,raw_missing_citation_count,rejected_invalid_citations_count,raw_facts_proxy_on_rejected_count,manual_factual_accuracy,generator,partial_sample
+top1,12,8,4,1.0,0.25,1.0,1.0,1.0,5222.3,8,6,6,,ollama,False
+top3,12,8,4,1.0,0.5,1.0,1.0,1.0,8002.9,6,4,4,,ollama,False
+adaptive,12,8,4,1.0,0.25,1.0,1.0,1.0,10535.2,8,6,6,,ollama,False

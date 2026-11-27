@@ -1,0 +1,420 @@
+[
+  {
+    "document_id": "ENT-2026",
+    "family": "ENT",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Entrega padrão",
+    "text": "Pedidos comuns de materiais devem ser entregues em até 30 dias corridos após a confirmação do pedido. A equipe registra a previsão de chegada e comunica atrasos ao comprador.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "ENT-2024",
+    "family": "ENT",
+    "version": "2024",
+    "department": "logistica",
+    "title": "Entrega padrão histórica",
+    "text": "Pedidos comuns de materiais devem ser entregues em até 45 dias corridos após a confirmação do pedido. A comunicação de atraso é feita ao comprador.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "URG-2026",
+    "family": "URG",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Entrega emergencial",
+    "text": "Pedidos classificados como emergenciais devem chegar em até 48 horas após a liberação. O prazo normal de entrega não se aplica a essa modalidade.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "IMP-2026",
+    "family": "IMP",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Importação",
+    "text": "O prazo de entrega de materiais importados é de 90 dias corridos após o embarque internacional. A confirmação do pedido não inicia essa contagem.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "DEV-2026",
+    "family": "DEV",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Devolução",
+    "text": "O retorno de materiais rejeitados deve ser solicitado em até 10 dias úteis após a inspeção. A transportadora não define o prazo de entrega do pedido original.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "ATR-2026",
+    "family": "ATR",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Atrasos",
+    "text": "Em caso de atraso na entrega, o fornecedor deve enviar justificativa por escrito e uma nova previsão. A multa contratual depende do contrato específico.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "TRA-2026",
+    "family": "TRA",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Transporte",
+    "text": "Alterações de rota devem ser registradas antes da chegada do veículo. O registro de rota não modifica o prazo contratual de entrega. A placa e a transportadora devem constar no sistema.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "FRA-2026",
+    "family": "FRA",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Embalagem",
+    "text": "Materiais frágeis exigem embalagem reforçada e etiqueta visível. A inspeção verifica avarias antes de confirmar o recebimento.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "PAG-2026",
+    "family": "PAG",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Pagamento regular",
+    "text": "O pagamento de notas fiscais aprovadas ocorre em até 15 dias úteis após a aprovação. Uma nota corrigida reinicia a contagem a partir da nova aprovação.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "PAG-2024",
+    "family": "PAG",
+    "version": "2024",
+    "department": "financeiro",
+    "title": "Pagamento histórico",
+    "text": "O pagamento de notas fiscais aprovadas ocorria em até 20 dias úteis após a aprovação. A regra foi substituída em 2026.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "ANT-2026",
+    "family": "ANT",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Adiantamento",
+    "text": "Adiantamentos contratuais são liquidados em até 5 dias úteis após a autorização de alçada. Não se confundem com o pagamento regular de notas fiscais.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "REE-2026",
+    "family": "REE",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Reembolso",
+    "text": "Despesas de viagem aprovadas são reembolsadas em até 7 dias úteis após a validação dos comprovantes. Reembolso não é pagamento de fornecedor.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "NF-2026",
+    "family": "NF",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Nota rejeitada",
+    "text": "Notas fiscais com divergência devem ser devolvidas ao fornecedor para correção. É proibido pagar uma nota rejeitada antes de nova aprovação.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "CON-2026",
+    "family": "CON",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Conciliação",
+    "text": "A conciliação bancária compara diariamente os lançamentos e os extratos. Divergências devem ser investigadas antes do fechamento contábil.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "EXT-2026",
+    "family": "EXT",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Pagamento extraordinário",
+    "text": "Pagamentos extraordinários exigem autorização da diretoria financeira. O prazo de pagamento é definido individualmente na autorização.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "EST-2026",
+    "family": "EST",
+    "version": "2026",
+    "department": "estoque",
+    "title": "Contagem cíclica",
+    "text": "Itens de alto giro são contados mensalmente. Os demais itens são contados trimestralmente. Toda divergência deve ser registrada.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "INV-2026",
+    "family": "INV",
+    "version": "2026",
+    "department": "estoque",
+    "title": "Inventário geral",
+    "text": "O inventário geral ocorre uma vez por ano. A contagem cíclica não substitui o inventário geral.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "VAL-2026",
+    "family": "VAL",
+    "version": "2026",
+    "department": "estoque",
+    "title": "Validade",
+    "text": "Produtos com validade seguem a regra primeiro a vencer, primeiro a sair. A data de entrada não tem prioridade sobre a data de vencimento.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "DAN-2026",
+    "family": "DAN",
+    "version": "2026",
+    "department": "estoque",
+    "title": "Avarias",
+    "text": "Materiais danificados são segregados em área de quarentena até avaliação técnica. A liberação exige registro do responsável.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "LOT-2026",
+    "family": "LOT",
+    "version": "2026",
+    "department": "estoque",
+    "title": "Rastreabilidade",
+    "text": "Toda movimentação de estoque deve registrar o lote e o responsável. A etiqueta externa não substitui o registro no sistema.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "MFA-2026",
+    "family": "MFA",
+    "version": "2026",
+    "department": "seguranca",
+    "title": "Acesso remoto",
+    "text": "A autenticação multifator é obrigatória para acesso remoto aos sistemas corporativos. A senha isolada não é suficiente.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "SEN-2026",
+    "family": "SEN",
+    "version": "2026",
+    "department": "seguranca",
+    "title": "Credenciais",
+    "text": "É proibido compartilhar credenciais pessoais, inclusive com colegas do mesmo departamento. Contas de serviço seguem política própria.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "INC-2026",
+    "family": "INC",
+    "version": "2026",
+    "department": "seguranca",
+    "title": "Incidentes",
+    "text": "Suspeitas de comprometimento devem ser comunicadas à equipe de segurança em até uma hora após a identificação. O usuário não deve apagar evidências.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "DES-2026",
+    "family": "DES",
+    "version": "2026",
+    "department": "seguranca",
+    "title": "Inatividade",
+    "text": "Contas sem utilização por 90 dias devem ser revisadas para possível desativação. A revisão não equivale à exclusão imediata.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "COT-2026",
+    "family": "COT",
+    "version": "2026",
+    "department": "suprimentos",
+    "title": "Cotação",
+    "text": "Compras acima de R$ 25 mil exigem três propostas comerciais válidas, salvo exceção formalmente aprovada. O menor preço não é o único critério.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "CAD-2026",
+    "family": "CAD",
+    "version": "2026",
+    "department": "suprimentos",
+    "title": "Homologação",
+    "text": "O fornecedor só pode receber novos pedidos após homologação cadastral. A equipe verifica documentação fiscal e integridade.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "EME-2026",
+    "family": "EME",
+    "version": "2026",
+    "department": "suprimentos",
+    "title": "Compra emergencial",
+    "text": "A dispensa de cotação em compra emergencial exige justificativa escrita e aprovação de alçada. O caráter emergencial não elimina a homologação.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "RET-2026",
+    "family": "RET",
+    "version": "2026",
+    "department": "governanca",
+    "title": "Retenção",
+    "text": "Registros de aprovação de compras são mantidos por cinco anos após o encerramento do processo. A retenção de outros registros segue tabela própria.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "VER-2026",
+    "family": "VER",
+    "version": "2026",
+    "department": "governanca",
+    "title": "Vigência",
+    "text": "A publicação de nova política substitui a versão anterior na data de entrada em vigor. Versões antigas permanecem disponíveis para auditoria.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "CLA-2026",
+    "family": "CLA",
+    "version": "2026",
+    "department": "governanca",
+    "title": "Classificação",
+    "text": "Documentos confidenciais só podem ser compartilhados com grupos expressamente autorizados. O acesso ao departamento não concede automaticamente acesso a todos os documentos.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "URG-2024",
+    "family": "URG",
+    "version": "2024",
+    "department": "logistica",
+    "title": "Entrega emergencial histórica",
+    "text": "Pedidos emergenciais tinham prazo de 72 horas após a liberação. O prazo de pedidos comuns seguia política própria.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "IMP-2024",
+    "family": "IMP",
+    "version": "2024",
+    "department": "logistica",
+    "title": "Importação histórica",
+    "text": "Materiais importados tinham prazo de 120 dias corridos após o embarque internacional.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "ANT-2024",
+    "family": "ANT",
+    "version": "2024",
+    "department": "financeiro",
+    "title": "Adiantamento histórico",
+    "text": "Adiantamentos contratuais eram liquidados em até 10 dias úteis após autorização.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "REE-2024",
+    "family": "REE",
+    "version": "2024",
+    "department": "financeiro",
+    "title": "Reembolso histórico",
+    "text": "Despesas de viagem aprovadas eram reembolsadas em até 12 dias úteis após validação.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "REC-2026",
+    "family": "REC",
+    "version": "2026",
+    "department": "logistica",
+    "title": "Recebimento físico",
+    "text": "O almoxarifado deve concluir a conferência física em até 2 dias úteis após a chegada. Esse prazo de recebimento não inclui o transporte do fornecedor. A entrega padrão é controlada por política distinta. Divergências de quantidade são registradas em formulário de ocorrência.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "PRE-2026",
+    "family": "PRE",
+    "version": "2026",
+    "department": "financeiro",
+    "title": "Previsão de pagamento",
+    "text": "A previsão de pagamento de fornecedores é atualizada toda segunda-feira. O registro de previsão não constitui aprovação de nota fiscal nem garante a data de quitação. A tesouraria publica projeções para os próximos 30 dias.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "SOL-2026",
+    "family": "SOL",
+    "version": "2026",
+    "department": "seguranca",
+    "title": "Solicitações de suporte",
+    "text": "Solicitações comuns de suporte devem receber confirmação em até quatro horas úteis. Suspeitas de comprometimento de contas não seguem o prazo de atendimento comum. A equipe de segurança trata incidentes em canal próprio.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  },
+  {
+    "document_id": "AUD-2026",
+    "family": "AUD",
+    "version": "2026",
+    "department": "governanca",
+    "title": "Auditoria documental",
+    "text": "Relatórios de auditoria interna são mantidos por sete anos após a emissão. Registros de compras seguem prazo próprio. O acesso a relatórios de auditoria depende de autorização específica.",
+    "allowed_groups": [
+      "benchmark_readers"
+    ]
+  }
+]

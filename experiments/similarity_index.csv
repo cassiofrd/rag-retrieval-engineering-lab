@@ -1,0 +1,2 @@
+﻿model,chunks,dimensions,index_embedding_ms,min_doc_norm,mean_doc_norm,max_doc_norm
+intfloat/multilingual-e5-small,36,384,443.71380005031824,0.9999999100909809,1.0000000080494542,1.0000001147834838

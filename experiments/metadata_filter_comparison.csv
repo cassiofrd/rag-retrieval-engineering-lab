@@ -1,0 +1,97 @@
+﻿mode,method,question,candidates,Hit@1,Hit@3,AllEvidence@3,EvidenceCoverage@3,MRR,Tokens@3
+baseline,vector,Qual é o prazo de entrega vigente?,18,0.0,1.0,1.0,1.0,0.5,143
+baseline,bm25,Qual é o prazo de entrega vigente?,18,0.0,0.0,0.0,0.0,0.08333333333333333,122
+baseline,hybrid_rrf,Qual é o prazo de entrega vigente?,18,0.0,0.0,0.0,0.0,0.16666666666666666,116
+filtered,vector,Qual é o prazo de entrega vigente?,2,1.0,1.0,1.0,1.0,1.0,90
+filtered,bm25,Qual é o prazo de entrega vigente?,2,1.0,1.0,1.0,1.0,1.0,90
+filtered,hybrid_rrf,Qual é o prazo de entrega vigente?,2,1.0,1.0,1.0,1.0,1.0,90
+baseline,vector,Qual era o prazo de entrega em 2024?,18,1.0,1.0,1.0,1.0,1.0,148
+baseline,bm25,Qual era o prazo de entrega em 2024?,18,1.0,1.0,1.0,1.0,1.0,121
+baseline,hybrid_rrf,Qual era o prazo de entrega em 2024?,18,1.0,1.0,1.0,1.0,1.0,148
+filtered,vector,Qual era o prazo de entrega em 2024?,1,1.0,1.0,1.0,1.0,1.0,54
+filtered,bm25,Qual era o prazo de entrega em 2024?,1,1.0,1.0,1.0,1.0,1.0,54
+filtered,hybrid_rrf,Qual era o prazo de entrega em 2024?,1,1.0,1.0,1.0,1.0,1.0,54
+baseline,vector,Como o fornecedor deve comunicar um atraso?,18,1.0,1.0,1.0,1.0,1.0,127
+baseline,bm25,Como o fornecedor deve comunicar um atraso?,18,1.0,1.0,1.0,1.0,1.0,147
+baseline,hybrid_rrf,Como o fornecedor deve comunicar um atraso?,18,1.0,1.0,1.0,1.0,1.0,149
+filtered,vector,Como o fornecedor deve comunicar um atraso?,16,1.0,1.0,1.0,1.0,1.0,118
+filtered,bm25,Como o fornecedor deve comunicar um atraso?,16,1.0,1.0,1.0,1.0,1.0,132
+filtered,hybrid_rrf,Como o fornecedor deve comunicar um atraso?,16,1.0,1.0,1.0,1.0,1.0,134
+baseline,vector,Qual é o prazo de pagamento vigente após aprovação?,18,1.0,1.0,1.0,1.0,1.0,136
+baseline,bm25,Qual é o prazo de pagamento vigente após aprovação?,18,0.0,1.0,1.0,1.0,0.5,129
+baseline,hybrid_rrf,Qual é o prazo de pagamento vigente após aprovação?,18,1.0,1.0,1.0,1.0,1.0,136
+filtered,vector,Qual é o prazo de pagamento vigente após aprovação?,2,1.0,1.0,1.0,1.0,1.0,82
+filtered,bm25,Qual é o prazo de pagamento vigente após aprovação?,2,1.0,1.0,1.0,1.0,1.0,82
+filtered,hybrid_rrf,Qual é o prazo de pagamento vigente após aprovação?,2,1.0,1.0,1.0,1.0,1.0,82
+baseline,vector,Qual era o prazo de pagamento em 2024?,18,1.0,1.0,1.0,1.0,1.0,137
+baseline,bm25,Qual era o prazo de pagamento em 2024?,18,0.0,0.0,0.0,0.0,0.25,136
+baseline,hybrid_rrf,Qual era o prazo de pagamento em 2024?,18,0.0,1.0,1.0,1.0,0.5,141
+filtered,vector,Qual era o prazo de pagamento em 2024?,1,1.0,1.0,1.0,1.0,1.0,44
+filtered,bm25,Qual era o prazo de pagamento em 2024?,1,1.0,1.0,1.0,1.0,1.0,44
+filtered,hybrid_rrf,Qual era o prazo de pagamento em 2024?,1,1.0,1.0,1.0,1.0,1.0,44
+baseline,vector,O que acontece com uma nota incorreta e quando o prazo reinicia?,18,1.0,1.0,1.0,1.0,1.0,132
+baseline,bm25,O que acontece com uma nota incorreta e quando o prazo reinicia?,18,1.0,1.0,1.0,1.0,1.0,105
+baseline,hybrid_rrf,O que acontece com uma nota incorreta e quando o prazo reinicia?,18,1.0,1.0,1.0,1.0,1.0,105
+filtered,vector,O que acontece com uma nota incorreta e quando o prazo reinicia?,16,1.0,1.0,1.0,1.0,1.0,132
+filtered,bm25,O que acontece com uma nota incorreta e quando o prazo reinicia?,16,1.0,1.0,1.0,1.0,1.0,105
+filtered,hybrid_rrf,O que acontece com uma nota incorreta e quando o prazo reinicia?,16,1.0,1.0,1.0,1.0,1.0,105
+baseline,vector,Com que frequência são contados itens de alto giro?,18,1.0,1.0,1.0,1.0,1.0,154
+baseline,bm25,Com que frequência são contados itens de alto giro?,18,1.0,1.0,1.0,1.0,1.0,134
+baseline,hybrid_rrf,Com que frequência são contados itens de alto giro?,18,1.0,1.0,1.0,1.0,1.0,134
+filtered,vector,Com que frequência são contados itens de alto giro?,16,1.0,1.0,1.0,1.0,1.0,154
+filtered,bm25,Com que frequência são contados itens de alto giro?,16,1.0,1.0,1.0,1.0,1.0,134
+filtered,hybrid_rrf,Com que frequência são contados itens de alto giro?,16,1.0,1.0,1.0,1.0,1.0,134
+baseline,vector,Qual regra deve ser seguida para produtos com validade?,18,1.0,1.0,1.0,1.0,1.0,142
+baseline,bm25,Qual regra deve ser seguida para produtos com validade?,18,1.0,1.0,1.0,1.0,1.0,136
+baseline,hybrid_rrf,Qual regra deve ser seguida para produtos com validade?,18,1.0,1.0,1.0,1.0,1.0,142
+filtered,vector,Qual regra deve ser seguida para produtos com validade?,16,1.0,1.0,1.0,1.0,1.0,142
+filtered,bm25,Qual regra deve ser seguida para produtos com validade?,16,1.0,1.0,1.0,1.0,1.0,142
+filtered,hybrid_rrf,Qual regra deve ser seguida para produtos com validade?,16,1.0,1.0,1.0,1.0,1.0,142
+baseline,vector,Quais duas regras protegem o acesso remoto e as credenciais?,18,1.0,1.0,1.0,1.0,1.0,120
+baseline,bm25,Quais duas regras protegem o acesso remoto e as credenciais?,18,1.0,1.0,1.0,1.0,1.0,125
+baseline,hybrid_rrf,Quais duas regras protegem o acesso remoto e as credenciais?,18,1.0,1.0,1.0,1.0,1.0,136
+filtered,vector,Quais duas regras protegem o acesso remoto e as credenciais?,16,1.0,1.0,1.0,1.0,1.0,120
+filtered,bm25,Quais duas regras protegem o acesso remoto e as credenciais?,16,1.0,1.0,1.0,1.0,1.0,125
+filtered,hybrid_rrf,Quais duas regras protegem o acesso remoto e as credenciais?,16,1.0,1.0,1.0,1.0,1.0,136
+baseline,vector,O que deve ser registrado quando muda a rota de transporte?,18,1.0,1.0,1.0,1.0,1.0,84
+baseline,bm25,O que deve ser registrado quando muda a rota de transporte?,18,1.0,1.0,1.0,1.0,1.0,116
+baseline,hybrid_rrf,O que deve ser registrado quando muda a rota de transporte?,18,1.0,1.0,1.0,1.0,1.0,112
+filtered,vector,O que deve ser registrado quando muda a rota de transporte?,16,1.0,1.0,1.0,1.0,1.0,84
+filtered,bm25,O que deve ser registrado quando muda a rota de transporte?,16,1.0,1.0,1.0,1.0,1.0,109
+filtered,hybrid_rrf,O que deve ser registrado quando muda a rota de transporte?,16,1.0,1.0,1.0,1.0,1.0,112
+baseline,vector,Quando investigar divergências na conciliação?,18,1.0,1.0,1.0,1.0,1.0,146
+baseline,bm25,Quando investigar divergências na conciliação?,18,1.0,1.0,1.0,1.0,1.0,145
+baseline,hybrid_rrf,Quando investigar divergências na conciliação?,18,1.0,1.0,1.0,1.0,1.0,146
+filtered,vector,Quando investigar divergências na conciliação?,16,1.0,1.0,1.0,1.0,1.0,146
+filtered,bm25,Quando investigar divergências na conciliação?,16,1.0,1.0,1.0,1.0,1.0,146
+filtered,hybrid_rrf,Quando investigar divergências na conciliação?,16,1.0,1.0,1.0,1.0,1.0,146
+baseline,vector,Como tratar divergências entre duas contagens de inventário?,18,1.0,1.0,1.0,1.0,1.0,146
+baseline,bm25,Como tratar divergências entre duas contagens de inventário?,18,1.0,1.0,1.0,1.0,1.0,148
+baseline,hybrid_rrf,Como tratar divergências entre duas contagens de inventário?,18,1.0,1.0,1.0,1.0,1.0,148
+filtered,vector,Como tratar divergências entre duas contagens de inventário?,16,1.0,1.0,1.0,1.0,1.0,146
+filtered,bm25,Como tratar divergências entre duas contagens de inventário?,16,1.0,1.0,1.0,1.0,1.0,148
+filtered,hybrid_rrf,Como tratar divergências entre duas contagens de inventário?,16,1.0,1.0,1.0,1.0,1.0,146
+baseline,vector,O que é necessário para criar uma conta corporativa?,18,1.0,1.0,1.0,1.0,1.0,138
+baseline,bm25,O que é necessário para criar uma conta corporativa?,18,0.0,1.0,1.0,1.0,0.5,140
+baseline,hybrid_rrf,O que é necessário para criar uma conta corporativa?,18,1.0,1.0,1.0,1.0,1.0,141
+filtered,vector,O que é necessário para criar uma conta corporativa?,16,1.0,1.0,1.0,1.0,1.0,138
+filtered,bm25,O que é necessário para criar uma conta corporativa?,16,0.0,1.0,1.0,1.0,0.5,140
+filtered,hybrid_rrf,O que é necessário para criar uma conta corporativa?,16,1.0,1.0,1.0,1.0,1.0,141
+baseline,vector,Quais verificações são exigidas na homologação de fornecedores?,18,1.0,1.0,1.0,1.0,1.0,136
+baseline,bm25,Quais verificações são exigidas na homologação de fornecedores?,18,1.0,1.0,1.0,1.0,1.0,114
+baseline,hybrid_rrf,Quais verificações são exigidas na homologação de fornecedores?,18,1.0,1.0,1.0,1.0,1.0,117
+filtered,vector,Quais verificações são exigidas na homologação de fornecedores?,16,1.0,1.0,1.0,1.0,1.0,136
+filtered,bm25,Quais verificações são exigidas na homologação de fornecedores?,16,1.0,1.0,1.0,1.0,1.0,92
+filtered,hybrid_rrf,Quais verificações são exigidas na homologação de fornecedores?,16,1.0,1.0,1.0,1.0,1.0,139
+baseline,vector,O que precisa ser preservado no processo de auditoria?,18,1.0,1.0,1.0,1.0,1.0,136
+baseline,bm25,O que precisa ser preservado no processo de auditoria?,18,1.0,1.0,1.0,1.0,1.0,126
+baseline,hybrid_rrf,O que precisa ser preservado no processo de auditoria?,18,1.0,1.0,1.0,1.0,1.0,138
+filtered,vector,O que precisa ser preservado no processo de auditoria?,16,1.0,1.0,1.0,1.0,1.0,136
+filtered,bm25,O que precisa ser preservado no processo de auditoria?,16,1.0,1.0,1.0,1.0,1.0,126
+filtered,hybrid_rrf,O que precisa ser preservado no processo de auditoria?,16,1.0,1.0,1.0,1.0,1.0,138
+baseline,vector,O que deve ocorrer com o acesso após um desligamento?,18,1.0,1.0,1.0,1.0,1.0,133
+baseline,bm25,O que deve ocorrer com o acesso após um desligamento?,18,1.0,1.0,1.0,1.0,1.0,136
+baseline,hybrid_rrf,O que deve ocorrer com o acesso após um desligamento?,18,1.0,1.0,1.0,1.0,1.0,130
+filtered,vector,O que deve ocorrer com o acesso após um desligamento?,16,1.0,1.0,1.0,1.0,1.0,133
+filtered,bm25,O que deve ocorrer com o acesso após um desligamento?,16,1.0,1.0,1.0,1.0,1.0,136
+filtered,hybrid_rrf,O que deve ocorrer com o acesso após um desligamento?,16,1.0,1.0,1.0,1.0,1.0,130
